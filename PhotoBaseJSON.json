@@ -1,66 +1,10 @@
 {
-  "lastUpdated": "2026-11-29T11:47:24.643Z",
+  "lastUpdated": "2026-11-30T11:46:33.564Z",
   "generatedBy": "buildPhotoBaseJSON (Apps Script) — pre-enrichment base",
   "counts": {
-    "total": 197
+    "total": 195
   },
   "items": [
-    {
-      "parentName": "3 Button Overcoat - Brown",
-      "category": "Overcoats",
-      "poRef": "TH3559",
-      "skus": [
-        "SL-CT-BROWNBUTTON-3XL",
-        "SL-CT-BROWNBUTTON-L",
-        "SL-CT-BROWNBUTTON-M",
-        "SL-CT-BROWNBUTTON-S",
-        "SL-CT-BROWNBUTTON-XL",
-        "SL-CT-BROWNBUTTON-XXL"
-      ],
-      "bulkExf": "",
-      "bulkEtaDate": "2026-10-26",
-      "bulkEta": "End of October",
-      "shipment": "",
-      "received": true,
-      "landedDate": "2026-10-26",
-      "ppsSize": "",
-      "ppsLanded": false,
-      "ppsDisplay": "",
-      "ppsDate": "",
-      "topsSize": "",
-      "topsLanded": false,
-      "topsDisplay": "",
-      "topsDate": "",
-      "shotStatus": "Shot"
-    },
-    {
-      "parentName": "3 Button Overcoat - Light Grey",
-      "category": "Overcoats",
-      "poRef": "TH3559",
-      "skus": [
-        "SL-CT-LIGHTGREYBUTTON-3XL",
-        "SL-CT-LIGHTGREYBUTTON-L",
-        "SL-CT-LIGHTGREYBUTTON-M",
-        "SL-CT-LIGHTGREYBUTTON-S",
-        "SL-CT-LIGHTGREYBUTTON-XL",
-        "SL-CT-LIGHTGREYBUTTON-XXL"
-      ],
-      "bulkExf": "",
-      "bulkEtaDate": "2026-10-26",
-      "bulkEta": "End of October",
-      "shipment": "",
-      "received": true,
-      "landedDate": "2026-10-26",
-      "ppsSize": "",
-      "ppsLanded": false,
-      "ppsDisplay": "",
-      "ppsDate": "",
-      "topsSize": "",
-      "topsLanded": false,
-      "topsDisplay": "",
-      "topsDate": "",
-      "shotStatus": "Shot"
-    },
     {
       "parentName": "Athletic Fit Stretch Blazer - Lightweight Heathered Latte",
       "category": "Blazers",
@@ -1441,7 +1385,7 @@
         "SL-BLAZER-BRUSHEDWALNUT-48"
       ],
       "bulkExf": "2026-09-28",
-      "bulkEtaDate": "2026-12-06",
+      "bulkEtaDate": "2026-12-07",
       "bulkEta": "Early December",
       "shipment": "Sea",
       "received": false,
@@ -1470,7 +1414,7 @@
         "SL-BLAZER-DKFORESTGREEN-48"
       ],
       "bulkExf": "2026-09-28",
-      "bulkEtaDate": "2026-12-06",
+      "bulkEtaDate": "2026-12-07",
       "bulkEta": "Early December",
       "shipment": "Sea",
       "received": false,
@@ -1499,7 +1443,7 @@
         "SL-BLAZER-GREYCHALKSTR-48"
       ],
       "bulkExf": "2026-09-28",
-      "bulkEtaDate": "2026-12-06",
+      "bulkEtaDate": "2026-12-07",
       "bulkEta": "Early December",
       "shipment": "Sea",
       "received": false,
@@ -1530,7 +1474,7 @@
         "SL-PANT-BRUSHEDWALNUT-40"
       ],
       "bulkExf": "2026-09-28",
-      "bulkEtaDate": "2026-12-06",
+      "bulkEtaDate": "2026-12-07",
       "bulkEta": "Early December",
       "shipment": "Sea",
       "received": false,
@@ -1561,7 +1505,7 @@
         "SL-PANT-DKFORESTGREEN-40"
       ],
       "bulkExf": "2026-09-28",
-      "bulkEtaDate": "2026-12-06",
+      "bulkEtaDate": "2026-12-07",
       "bulkEta": "Early December",
       "shipment": "Sea",
       "received": false,
@@ -1592,7 +1536,7 @@
         "SL-PANT-GREYCHALKSTR-40"
       ],
       "bulkExf": "2026-09-28",
-      "bulkEtaDate": "2026-12-06",
+      "bulkEtaDate": "2026-12-07",
       "bulkEta": "Early December",
       "shipment": "Sea",
       "received": false,
@@ -1619,7 +1563,7 @@
         "SL-BLAZER-BRUSHEDWALNUT-46SHORT"
       ],
       "bulkExf": "2026-09-28",
-      "bulkEtaDate": "2026-12-06",
+      "bulkEtaDate": "2026-12-07",
       "bulkEta": "Early December",
       "shipment": "Sea",
       "received": false,
@@ -1646,7 +1590,7 @@
         "SL-BLAZER-DKFORESTGREEN-46SHORT"
       ],
       "bulkExf": "2026-09-28",
-      "bulkEtaDate": "2026-12-06",
+      "bulkEtaDate": "2026-12-07",
       "bulkEta": "Early December",
       "shipment": "Sea",
       "received": false,
@@ -1673,7 +1617,7 @@
         "SL-BLAZER-GREYCHALKSTR-46SHORT"
       ],
       "bulkExf": "2026-09-28",
-      "bulkEtaDate": "2026-12-06",
+      "bulkEtaDate": "2026-12-07",
       "bulkEta": "Early December",
       "shipment": "Sea",
       "received": false,
