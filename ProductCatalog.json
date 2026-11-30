@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-30T11:46:36.363Z",
-  "count": 1619,
+  "lastUpdated": "2026-11-30T13:39:43.481Z",
+  "count": 1637,
   "products": [
     {
       "parentName": "\"The Aaria\" Sport Shirt - Light Grey Bengal Stripe",
@@ -89,6 +89,12 @@
     {
       "parentName": "\"The Aston\" Navy Pique Casual Button Down",
       "category": "Casual Button Down",
+      "poRef": "",
+      "sizes": "3XL, Large, Medium, Small, XL, XXL"
+    },
+    {
+      "parentName": "\"The Astor\" Solid Midnight Navy",
+      "category": "Dress Shirt",
       "poRef": "",
       "sizes": "3XL, Large, Medium, Small, XL, XXL"
     },
@@ -363,6 +369,12 @@
       "sizes": "3XL, Large, Medium, Small, XL, XS, XXL"
     },
     {
+      "parentName": "\"The Callum\" Grey Mini Bengal Stripe",
+      "category": "Dress Shirt",
+      "poRef": "",
+      "sizes": "3XL, Large, Medium, Small, XL, XXL"
+    },
+    {
       "parentName": "\"The Camden\" Navy & White Floral",
       "category": "Polos",
       "poRef": "",
@@ -535,6 +547,12 @@
       "category": "Dress Shirt",
       "poRef": "",
       "sizes": "Small, Medium, Large, XL, XXL, 3XL"
+    },
+    {
+      "parentName": "\"The Delmar\" Dark Grey Micro Houndstooth",
+      "category": "Dress Shirt",
+      "poRef": "",
+      "sizes": "3XL, Large, Medium, Small, XL, XXL"
     },
     {
       "parentName": "\"The Delray\" Navy & Pink Cross Stitch",
@@ -927,6 +945,12 @@
       "sizes": "3XL, Large, Medium, Small, XL, XXL"
     },
     {
+      "parentName": "\"The Harvey\" Solid Navy",
+      "category": "SSBD",
+      "poRef": "",
+      "sizes": "3XL, Large, Medium, Small, XL, XXL"
+    },
+    {
       "parentName": "\"The Hawkeye\" Solid Plum",
       "category": "Dress Shirt",
       "poRef": "",
@@ -1167,6 +1191,12 @@
       "sizes": "3XL, Large, Medium, Small, XL, XXL"
     },
     {
+      "parentName": "\"The Kenmore\" Lavender Micro Stripe",
+      "category": "Dress Shirt",
+      "poRef": "",
+      "sizes": "3XL, Large, Medium, Small, XL, XXL"
+    },
+    {
       "parentName": "\"The Keystone\" Pink & Navy Windowpane",
       "category": "Dress Shirt",
       "poRef": "",
@@ -1295,6 +1325,12 @@
     {
       "parentName": "\"The Lincoln'' Olive Cotton Short Sleeve Button Down",
       "category": "SSBD",
+      "poRef": "",
+      "sizes": "3XL, Large, Medium, Small, XL, XXL"
+    },
+    {
+      "parentName": "\"The Linden\" Pale Mint Check",
+      "category": "Dress Shirt",
       "poRef": "",
       "sizes": "3XL, Large, Medium, Small, XL, XXL"
     },
@@ -2031,6 +2067,12 @@
       "sizes": "3XL, Large, Medium, Small, XL, XS, XXL"
     },
     {
+      "parentName": "\"The Stanton\" Light Blue Mini Check",
+      "category": "Dress Shirt",
+      "poRef": "",
+      "sizes": "3XL, Large, Medium, Small, XL, XXL"
+    },
+    {
       "parentName": "\"The Steel'' Blue Floral Print",
       "category": "Polos",
       "poRef": "",
@@ -2115,6 +2157,12 @@
       "sizes": "Small, Medium, Large, XL, XXL, 3XL"
     },
     {
+      "parentName": "\"The Tremont\" Navy Circle Geo Print",
+      "category": "Dress Shirt",
+      "poRef": "",
+      "sizes": "3XL, Large, Medium, Small, XL, XXL"
+    },
+    {
       "parentName": "\"The Troy\" Navy Printed Linen Short Sleeve Button Down",
       "category": "SSBD",
       "poRef": "",
@@ -2179,6 +2227,12 @@
       "category": "Dress Shirt",
       "poRef": "",
       "sizes": "3XL, Large, Medium, Small, XL, XS, XXL"
+    },
+    {
+      "parentName": "\"The Waverly\" Light Pink Windowpane",
+      "category": "Dress Shirt",
+      "poRef": "",
+      "sizes": "3XL, Large, Medium, Small, XL, XXL"
     },
     {
       "parentName": "\"The Wellington'' Sport Shirt - Light Olive and White Bengal Stripe",
@@ -2787,6 +2841,18 @@
       "sizes": "38S, 40S, 42S, 44S, 46S"
     },
     {
+      "parentName": "Athletic Fit Stretch Blazer - Graphite Plaid",
+      "category": "Blazers",
+      "poRef": "",
+      "sizes": "36, 38, 40, 42, 44, 46, 48"
+    },
+    {
+      "parentName": "Athletic Fit Stretch Blazer - Graphite Plaid - Short",
+      "category": "Short Blazers",
+      "poRef": "",
+      "sizes": "38S, 40S, 42S, 44S, 46S"
+    },
+    {
       "parentName": "Athletic Fit Stretch Blazer - Grey & Royal Blue Plaid",
       "category": "Blazers",
       "poRef": "",
@@ -3291,6 +3357,18 @@
       "sizes": "38, 40, 42, 44, 46, 48"
     },
     {
+      "parentName": "Athletic Fit Stretch Blazer - Navy with Tan Windowpane",
+      "category": "Blazers",
+      "poRef": "",
+      "sizes": "36, 38, 40, 42, 44, 46, 48"
+    },
+    {
+      "parentName": "Athletic Fit Stretch Blazer - Navy with Tan Windowpane - Short",
+      "category": "Short Blazers",
+      "poRef": "",
+      "sizes": "38S, 40S, 42S, 44S, 46S"
+    },
+    {
       "parentName": "Athletic Fit Stretch Blazer - Olive with White Windowpane",
       "category": "Blazers",
       "poRef": "",
@@ -3442,6 +3520,18 @@
     },
     {
       "parentName": "Athletic Fit Stretch Blazer - Tan & White Windowpane - Short",
+      "category": "Short Blazers",
+      "poRef": "",
+      "sizes": "38S, 40S, 42S, 44S, 46S"
+    },
+    {
+      "parentName": "Athletic Fit Stretch Blazer - Tan Herringbone",
+      "category": "Blazers",
+      "poRef": "",
+      "sizes": "36, 38, 40, 42, 44, 46, 48"
+    },
+    {
+      "parentName": "Athletic Fit Stretch Blazer - Tan Herringbone - Short",
       "category": "Short Blazers",
       "poRef": "",
       "sizes": "38S, 40S, 42S, 44S, 46S"
@@ -3753,6 +3843,12 @@
       "sizes": "28, 29, 30, 31, 32, 33, 34, 36, 38, 40, 42"
     },
     {
+      "parentName": "Athletic Fit Stretch Suit Pants - Graphite Plaid",
+      "category": "Dress Pants",
+      "poRef": "",
+      "sizes": "29, 30, 31, 32, 33, 34, 36, 38, 40"
+    },
+    {
       "parentName": "Athletic Fit Stretch Suit Pants - Grey & Royal Blue Plaid",
       "category": "Dress Pants",
       "poRef": "",
@@ -3981,6 +4077,12 @@
       "sizes": "31S, 32S, 33S, 34S, 36S, 38S"
     },
     {
+      "parentName": "Athletic Fit Stretch Suit Pants - Navy with Tan Windowpane",
+      "category": "Dress Pants",
+      "poRef": "",
+      "sizes": "29, 30, 31, 32, 33, 34, 36, 38, 40"
+    },
+    {
       "parentName": "Athletic Fit Stretch Suit Pants - Olive with White Windowpane",
       "category": "Dress Pants",
       "poRef": "",
@@ -4054,6 +4156,12 @@
     },
     {
       "parentName": "Athletic Fit Stretch Suit Pants - Tan & White Windowpane",
+      "category": "Dress Pants",
+      "poRef": "",
+      "sizes": "29, 30, 31, 32, 33, 34, 36, 38, 40"
+    },
+    {
+      "parentName": "Athletic Fit Stretch Suit Pants - Tan Herringbone",
       "category": "Dress Pants",
       "poRef": "",
       "sizes": "29, 30, 31, 32, 33, 34, 36, 38, 40"
