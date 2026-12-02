@@ -1,7 +1,67 @@
 {
-  "lastUpdated": "2026-12-01T11:47:20.404Z",
+  "lastUpdated": "2026-12-02T11:47:42.243Z",
   "count": 428,
   "products": [
+    {
+      "name": "Athletic Fit Stretch Suit Vest - Black",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-01"
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Vest - Navy",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-01"
+    },
+    {
+      "name": "Athletic fit Stretch Suit Vest - Blue Plaid",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-27"
+    },
+    {
+      "name": "Athletic Fit Stretch Tuxedo Jacket - Black with Peak Lapel - SHORT",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-30"
+    },
+    {
+      "name": "Athletic Fit Stretch Tuxedo Jacket - Black with Peak Lapel",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-30"
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Blue Plaid - Short",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-30"
+    },
+    {
+      "name": "\"The Jameson\" Mini Navy Dot Print",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-09"
+    },
+    {
+      "name": "\"The Smokey\" Solid White With Olive Accents",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-30"
+    },
+    {
+      "name": "Pocket Square - Maroon",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-30"
+    },
+    {
+      "name": "Pocket Square - Navy",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-30"
+    },
     {
       "name": "Athletic Fit Stretch Blazer - Navy",
       "recentRestock": true,
@@ -73,12 +133,6 @@
       "recentRestock": true,
       "hasPO": true,
       "restock": "2026-11-09"
-    },
-    {
-      "name": "Athletic fit Stretch Suit Vest - Blue Plaid",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-27"
     },
     {
       "name": "\"The Springer\" Solid White - Classic Fit",
@@ -705,12 +759,6 @@
       "restock": "2026-11-09"
     },
     {
-      "name": "\"The Jameson\" Mini Navy Dot Print",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-09"
-    },
-    {
       "name": "\"The Kelce\" Solid Dark Olive Green",
       "recentRestock": true,
       "hasPO": true,
@@ -783,12 +831,7 @@
       "restock": "2026-11-03"
     },
     {
-      "name": "Athletic Fit Stretch Suit Vest - Black",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Suit Vest - Navy",
+      "name": "Trimmer",
       "recentRestock": false,
       "hasPO": true
     },
@@ -833,7 +876,12 @@
       "hasPO": true
     },
     {
-      "name": "Trimmer",
+      "name": "Athletic Fit Stretch Tech Pant - Mid Khaki",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Blue Plaid",
       "recentRestock": false,
       "hasPO": true
     },
@@ -848,27 +896,12 @@
       "hasPO": true
     },
     {
-      "name": "\"The Smokey\" Solid White With Olive Accents",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "\"The Rocky'' Powder Blue with White Stripes",
       "recentRestock": false,
       "hasPO": true
     },
     {
       "name": "\"The Springer\" Limited Edition: White with Navy Accents - Classic Fit",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Tech Pant - Mid Khaki",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Blue Plaid",
       "recentRestock": false,
       "hasPO": true
     },
@@ -888,52 +921,7 @@
       "hasPO": true
     },
     {
-      "name": "\"The Topper'' Navy Bengal Stripe",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Cannes'' Light Blue Mosaic Micro Print",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Lionel'' Light Grey Mini Diamond Jacquard",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Holmes'' Light Blue and Grey Windowpane",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Richie'' Purple Mini Houndstooth",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Winchester'' Pink Weave - Classic Fit",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Tuxedo Jacket - Black with Peak Lapel - SHORT",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Tuxedo Jacket - Black with Peak Lapel",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Athletic Fit Stretch Tuxedo Jacket - Navy with Peak Lapel",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Herbert\" Solid Pink - Classic fit",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1013,6 +1001,46 @@
       "hasPO": true
     },
     {
+      "name": "\"The Topper'' Navy Bengal Stripe",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Cannes'' Light Blue Mosaic Micro Print",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Lionel'' Light Grey Mini Diamond Jacquard",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Holmes'' Light Blue and Grey Windowpane",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Richie'' Purple Mini Houndstooth",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Winchester'' Pink Weave - Classic Fit",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Black Knot Cuff Links",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Mother of Pearl Cuff Links",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "Pocket Square - Black",
       "recentRestock": false,
       "hasPO": true
@@ -1058,12 +1086,7 @@
       "hasPO": true
     },
     {
-      "name": "Pocket Square - Maroon",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Pocket Square - Navy",
+      "name": "\"The Herbert\" Solid Pink - Classic fit",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1128,6 +1151,21 @@
       "hasPO": true
     },
     {
+      "name": "Red Woven Silk Tie",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Silk Pre-Tied Bow Tie - Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Silk Tie - Solid Dark Purple",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "\"The Cameron\" Solid Ivory",
       "recentRestock": false,
       "hasPO": true
@@ -1144,11 +1182,6 @@
     },
     {
       "name": "\"The Jagger'' Grey with Navy Big Gingham",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Blue Plaid - Short",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1179,31 +1212,6 @@
     },
     {
       "name": "Athletic Fit Stretch Tuxedo Jacket - Navy with Shawl Lapel",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Black Knot Cuff Links",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Mother of Pearl Cuff Links",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Red Woven Silk Tie",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Silk Pre-Tied Bow Tie - Black",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Silk Tie - Solid Dark Purple",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1588,6 +1596,11 @@
       "hasPO": true
     },
     {
+      "name": "Navy with White Dots Woven Silk Tie",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "\"The Renegade'' Sport Shirt - Black & Grey Mini Geo Print",
       "recentRestock": false,
       "hasPO": true
@@ -1874,11 +1887,6 @@
     },
     {
       "name": "\"The Astor\" Solid Midnight Navy",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Navy with White Dots Woven Silk Tie",
       "recentRestock": false,
       "hasPO": true
     },
