@@ -1,7 +1,31 @@
 {
-  "lastUpdated": "2026-12-02T11:47:42.243Z",
-  "count": 428,
+  "lastUpdated": "2026-12-03T11:58:28.670Z",
+  "count": 436,
   "products": [
+    {
+      "name": "Athletic Fit Stretch Blazer - Heathered Navy - Short",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-02"
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Heathered Bamboo - Short",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-02"
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Heathered Blue - Short",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-02"
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Black - Short",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-02"
+    },
     {
       "name": "Athletic Fit Stretch Suit Vest - Black",
       "recentRestock": true,
@@ -819,39 +843,7 @@
       "restock": "2026-11-05"
     },
     {
-      "name": "Double Breasted Peacoat - Grey",
-      "recentRestock": true,
-      "hasPO": false,
-      "restock": "2026-11-03"
-    },
-    {
-      "name": "3 Button Peak Lapel Overcoat - Navy",
-      "recentRestock": true,
-      "hasPO": false,
-      "restock": "2026-11-03"
-    },
-    {
       "name": "Trimmer",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Heathered Navy - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Heathered Bamboo - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Heathered Blue - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Black - Short",
       "recentRestock": false,
       "hasPO": true
     },
@@ -886,6 +878,31 @@
       "hasPO": true
     },
     {
+      "name": "\"The Topper'' Navy Bengal Stripe",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Cannes'' Light Blue Mosaic Micro Print",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Lionel'' Light Grey Mini Diamond Jacquard",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Holmes'' Light Blue and Grey Windowpane",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Richie'' Purple Mini Houndstooth",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "\"The Howard\" Solid Navy",
       "recentRestock": false,
       "hasPO": true
@@ -902,6 +919,11 @@
     },
     {
       "name": "\"The Springer\" Limited Edition: White with Navy Accents - Classic Fit",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Winchester'' Pink Weave - Classic Fit",
       "recentRestock": false,
       "hasPO": true
     },
@@ -997,36 +1019,6 @@
     },
     {
       "name": "Athletic Fit Stretch Blazer - Heathered Navy",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Topper'' Navy Bengal Stripe",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Cannes'' Light Blue Mosaic Micro Print",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Lionel'' Light Grey Mini Diamond Jacquard",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Holmes'' Light Blue and Grey Windowpane",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Richie'' Purple Mini Houndstooth",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Winchester'' Pink Weave - Classic Fit",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1391,21 +1383,6 @@
       "hasPO": true
     },
     {
-      "name": "\"The King\" Black and White Geo Prism Print",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Bayview\" Light Blue with Navy Geo",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Hunter\" Navy",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Casual Stretch Belt - Brown",
       "recentRestock": false,
       "hasPO": true
@@ -1437,21 +1414,6 @@
     },
     {
       "name": "\"The Prescott\" Abstract Black and Grey Houndstooth",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The McKinney\" Army Green Mosaic",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Edgewood\" Black with Grey Geo Squares",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Dominque\" Mid-Brown Bengal Stripe",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1547,6 +1509,21 @@
     },
     {
       "name": "Stretch Linen Short - Tan",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The McKinney\" Army Green Mosaic",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Edgewood\" Black with Grey Geo Squares",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Dominque\" Mid-Brown Bengal Stripe",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1736,12 +1713,17 @@
       "hasPO": true
     },
     {
-      "name": "Tech Ribbed Quarter Zip - Light Olive",
+      "name": "\"The King\" Black and White Geo Prism Print",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Tech Ribbed Quarter Zip - Black",
+      "name": "\"The Bayview\" Light Blue with Navy Geo",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Hunter\" Navy",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1887,6 +1869,16 @@
     },
     {
       "name": "\"The Astor\" Solid Midnight Navy",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Tech Ribbed Quarter Zip - Light Olive",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Tech Ribbed Quarter Zip - Black",
       "recentRestock": false,
       "hasPO": true
     },
@@ -2166,6 +2158,51 @@
       "hasPO": true
     },
     {
+      "name": "Performance Cotton Twill Shorts - Olive",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Performance Cotton Twill Shorts - Navy",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Performance Cotton Twill Shorts - Tan",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Ellsworth\" Navy, Light Blue and Green Gingham",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Halston\" Light Blue Micro Geo Print",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Bradford\" Light Blue Bengal Stripe",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Lawson\" Tan Mini Windowpane Check",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Carlisle\" Brown Micro Houndstooth",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Parker'' Navy, Light Blue and Pine Green Gingham",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "Athletic fit Shorts - Grey & White Seersucker",
       "recentRestock": false,
       "hasPO": true
@@ -2266,7 +2303,12 @@
       "hasPO": true
     },
     {
-      "name": "#N/A",
+      "name": "\"The Meadow\" Ivory Multi Floral Print Polo",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Langley\" Navy Micro Rectangle Polo",
       "recentRestock": false,
       "hasPO": true
     },
