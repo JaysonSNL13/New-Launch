@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-02T11:47:33.932Z",
-  "count": 1637,
+  "lastUpdated": "2026-12-03T11:57:23.278Z",
+  "count": 1647,
   "products": [
     {
       "parentName": "\"The Aaria\" Sport Shirt - Light Grey Bengal Stripe",
@@ -291,6 +291,12 @@
       "sizes": "38, 40, 42, 44, 46, 48, 50, 52"
     },
     {
+      "parentName": "\"The Bradford\" Light Blue Bengal Stripe",
+      "category": "Dress Shirt",
+      "poRef": "",
+      "sizes": "Small, Medium, Large, XL, XXL, 3XL"
+    },
+    {
       "parentName": "\"The Brady\" Light Pink & Light Blue Mini check",
       "category": "Dress Shirt",
       "poRef": "",
@@ -409,6 +415,12 @@
       "category": "Dress Shirt",
       "poRef": "",
       "sizes": "3XL, Large, Medium, Small, XL, XS, XXL"
+    },
+    {
+      "parentName": "\"The Carlisle\" Brown Micro Houndstooth",
+      "category": "Dress Shirt",
+      "poRef": "",
+      "sizes": "Small, Medium, Large, XL, XXL, 3XL"
     },
     {
       "parentName": "\"The Carlyle\" Blue Bengal Stripe",
@@ -669,6 +681,12 @@
       "sizes": "3XL, Large, Medium, Small, XL, XXL"
     },
     {
+      "parentName": "\"The Ellsworth\" Navy, Light Blue and Green Gingham",
+      "category": "Dress Shirt",
+      "poRef": "",
+      "sizes": "Small, Medium, Large, XL, XXL, 3XL"
+    },
+    {
       "parentName": "\"The Emerson\" Navy with White Floral",
       "category": "SSBD",
       "poRef": "",
@@ -901,6 +919,12 @@
       "category": "Sport Shirt",
       "poRef": "",
       "sizes": "3XL, Large, Medium, Small, XL, XS, XXL"
+    },
+    {
+      "parentName": "\"The Halston\" Light Blue Micro Geo Print",
+      "category": "Dress Shirt",
+      "poRef": "",
+      "sizes": "Small, Medium, Large, XL, XXL, 3XL"
     },
     {
       "parentName": "\"The Hampton\" White with Navy Accents",
@@ -1263,6 +1287,12 @@
       "sizes": "3XL, Large, Medium, Small, XL, XXL"
     },
     {
+      "parentName": "\"The Langley\" Navy Micro Rectangle Polo",
+      "category": "Polos",
+      "poRef": "",
+      "sizes": "Small, Medium, Large, XL, XXL, 3XL"
+    },
+    {
       "parentName": "\"The Larson\" Sport Shirt - Grey & Big Dot",
       "category": "Sport Shirt",
       "poRef": "",
@@ -1285,6 +1315,12 @@
       "category": "Sport Shirt",
       "poRef": "",
       "sizes": "3XL, Large, Medium, Small, XL, XXL"
+    },
+    {
+      "parentName": "\"The Lawson\" Tan Mini Windowpane Check",
+      "category": "Dress Shirt",
+      "poRef": "",
+      "sizes": "Small, Medium, Large, XL, XXL, 3XL"
     },
     {
       "parentName": "\"The Ledger\" Sport Shirt - Red, White and Navy Plaid",
@@ -1447,6 +1483,12 @@
       "category": "SSBD",
       "poRef": "",
       "sizes": "3XL, Large, Medium, Small, XL, XXL"
+    },
+    {
+      "parentName": "\"The Meadow\" Ivory Multi Floral Print Polo",
+      "category": "Polos",
+      "poRef": "",
+      "sizes": "Small, Medium, Large, XL, XXL, 3XL"
     },
     {
       "parentName": "\"The Melrose\" Light Purple Weave",
@@ -6617,6 +6659,24 @@
     {
       "parentName": "Performance Cotton Twill 5 Pocket Pant - White",
       "category": "Casual Pants",
+      "poRef": "",
+      "sizes": "29, 30, 31, 32, 33, 34, 36, 38, 40"
+    },
+    {
+      "parentName": "Performance Cotton Twill Shorts - Navy",
+      "category": "Shorts",
+      "poRef": "",
+      "sizes": "29, 30, 31, 32, 33, 34, 36, 38, 40"
+    },
+    {
+      "parentName": "Performance Cotton Twill Shorts - Olive",
+      "category": "Shorts",
+      "poRef": "",
+      "sizes": "29, 30, 31, 32, 33, 34, 36, 38, 40"
+    },
+    {
+      "parentName": "Performance Cotton Twill Shorts - Tan",
+      "category": "Shorts",
       "poRef": "",
       "sizes": "29, 30, 31, 32, 33, 34, 36, 38, 40"
     },
