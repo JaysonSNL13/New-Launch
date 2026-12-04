@@ -1,7 +1,31 @@
 {
-  "lastUpdated": "2026-12-03T11:58:28.670Z",
-  "count": 436,
+  "lastUpdated": "2026-12-04T11:46:58.151Z",
+  "count": 444,
   "products": [
+    {
+      "name": "Athletic Fit Stretch Blazer - Heathered Blue",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-03"
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Heathered Grey",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-03"
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Heathered Light Blue",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-03"
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Heathered Maroon",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-03"
+    },
     {
       "name": "Athletic Fit Stretch Blazer - Heathered Navy - Short",
       "recentRestock": true,
@@ -844,26 +868,6 @@
     },
     {
       "name": "Trimmer",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Heathered Blue",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Heathered Grey",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Heathered Light Blue",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Heathered Maroon",
       "recentRestock": false,
       "hasPO": true
     },
@@ -2173,36 +2177,6 @@
       "hasPO": true
     },
     {
-      "name": "\"The Ellsworth\" Navy, Light Blue and Green Gingham",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Halston\" Light Blue Micro Geo Print",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Bradford\" Light Blue Bengal Stripe",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Lawson\" Tan Mini Windowpane Check",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Carlisle\" Brown Micro Houndstooth",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Parker'' Navy, Light Blue and Pine Green Gingham",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Athletic fit Shorts - Grey & White Seersucker",
       "recentRestock": false,
       "hasPO": true
@@ -2309,6 +2283,76 @@
     },
     {
       "name": "\"The Langley\" Navy Micro Rectangle Polo",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Ellsworth\" Navy, Light Blue and Green Gingham",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Halston\" Light Blue Micro Geo Print",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Bradford\" Light Blue Bengal Stripe",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Lawson\" Tan Mini Windowpane Check",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Carlisle\" Brown Micro Houndstooth",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Parker'' Navy, Light Blue and Pine Green Gingham",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Seersucker Polo - White",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Dress Shoe - Light Brown",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Dress Shoe - Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Dress Shoe - Dark Brown",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Classic Tuxedo Shoe - Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Velvet Tuxedo Shoe - Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Low Top Sneaker - White & Tan",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Low Top Sneaker - White Leather",
       "recentRestock": false,
       "hasPO": true
     },
