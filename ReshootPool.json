@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-04T11:46:58.151Z",
-  "count": 444,
+  "lastUpdated": "2026-12-05T11:47:57.607Z",
+  "count": 445,
   "products": [
     {
       "name": "Athletic Fit Stretch Blazer - Heathered Blue",
@@ -438,7 +438,7 @@
       "name": "Athletic fit Stretch Jeans - Black",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-05"
+      "restock": "2026-11-13"
     },
     {
       "name": "Athletic Fit Stretch Jeans - Mid-Blue",
@@ -861,12 +861,6 @@
       "restock": "2026-11-06"
     },
     {
-      "name": "Athletic Fit Stretch Jeans - Slate Grey",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-05"
-    },
-    {
       "name": "Trimmer",
       "recentRestock": false,
       "hasPO": true
@@ -928,26 +922,6 @@
     },
     {
       "name": "\"The Winchester'' Pink Weave - Classic Fit",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Heathered Grey - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Lightweight Heathered Light Grey - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Navy - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Tuxedo Jacket - Navy with Peak Lapel",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1023,6 +997,26 @@
     },
     {
       "name": "Athletic Fit Stretch Blazer - Heathered Navy",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Heathered Grey - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Lightweight Heathered Light Grey - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Navy - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Tuxedo Jacket - Navy with Peak Lapel",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1167,17 +1161,17 @@
       "hasPO": true
     },
     {
+      "name": "Casual Stretch Belt - Brown",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "Athletic fit Stretch Jeans - Navy",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "\"The Fletcher'' Navy with Burgundy Windowpane",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Jagger'' Grey with Navy Big Gingham",
+      "name": "Athletic Fit Stretch Jeans - Slate Grey",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1208,6 +1202,16 @@
     },
     {
       "name": "Athletic Fit Stretch Tuxedo Jacket - Navy with Shawl Lapel",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Fletcher'' Navy with Burgundy Windowpane",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Jagger'' Grey with Navy Big Gingham",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1387,11 +1391,6 @@
       "hasPO": true
     },
     {
-      "name": "Casual Stretch Belt - Brown",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Athletic Fit Stretch Blazer - Lightweight Heathered Light Grey",
       "recentRestock": false,
       "hasPO": true
@@ -1543,6 +1542,11 @@
     },
     {
       "name": "Athletic Fit Stretch Tuxedo Jacket - Black with Shawl Lapel",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Suspenders",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1713,6 +1717,21 @@
     },
     {
       "name": "\"The Claridge\" Lilac Mid Stripe",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Casual Stretch Belt - Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Casual Stretch Belt - Light Brown",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Casual Stretch Belt - Light Grey",
       "recentRestock": false,
       "hasPO": true
     },
@@ -2018,21 +2037,6 @@
     },
     {
       "name": "Mid-Weight Ribbed Quarter Zip - Grey",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Casual Stretch Belt - Black",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Casual Stretch Belt - Light Brown",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Casual Stretch Belt - Light Grey",
       "recentRestock": false,
       "hasPO": true
     },
