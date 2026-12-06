@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T11:47:57.607Z",
+  "lastUpdated": "2026-12-06T11:48:11.551Z",
   "count": 445,
   "products": [
     {
@@ -819,54 +819,37 @@
       "restock": "2026-11-09"
     },
     {
-      "name": "Athletic Fit Stretch Tech Pant - Black",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-06"
-    },
-    {
-      "name": "Athletic Fit Stretch Tech Pant - Brown",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-06"
-    },
-    {
-      "name": "Athletic Fit Stretch Tech Pant - Charcoal",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-06"
-    },
-    {
-      "name": "Athletic Fit Stretch Tech Pant - Light Grey",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-06"
-    },
-    {
-      "name": "Athletic Fit Stretch Tech Pant - Light Khaki",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-06"
-    },
-    {
-      "name": "Athletic Fit Stretch Tech Pant - Navy",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-06"
-    },
-    {
-      "name": "Athletic Fit Stretch Tech Pant - Olive",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-06"
-    },
-    {
       "name": "Trimmer",
       "recentRestock": false,
       "hasPO": true
     },
     {
+      "name": "Athletic Fit Stretch Tech Pant - Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Tech Pant - Brown",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Tech Pant - Light Khaki",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Tech Pant - Light Grey",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "Athletic Fit Stretch Tech Pant - Mid Khaki",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Tech Pant - Navy",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1177,6 +1160,16 @@
     },
     {
       "name": "Athletic Fit Stretch Blazer - Heathered Light Blue - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Tech Pant - Charcoal",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Tech Pant - Olive",
       "recentRestock": false,
       "hasPO": true
     },
@@ -2271,12 +2264,12 @@
       "hasPO": true
     },
     {
-      "name": "\"The Gino \"- Solid Dark Olive Green",
+      "name": "\"The Harvey\" Solid Navy",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "\"The Harvey\" Solid Navy",
+      "name": "\"The Gino \"- Solid Dark Olive Green",
       "recentRestock": false,
       "hasPO": true
     },
