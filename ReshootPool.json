@@ -1,7 +1,13 @@
 {
-  "lastUpdated": "2026-12-06T11:48:11.551Z",
+  "lastUpdated": "2026-12-07T11:47:58.305Z",
   "count": 445,
   "products": [
+    {
+      "name": "Athletic Fit Stretch Flat Front Waistband Tuxedo Pants - Black",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-18"
+    },
     {
       "name": "Athletic Fit Stretch Blazer - Heathered Blue",
       "recentRestock": true,
@@ -283,12 +289,6 @@
       "recentRestock": true,
       "hasPO": false,
       "restock": "2026-11-23"
-    },
-    {
-      "name": "Athletic Fit Stretch Flat Front Waistband Tuxedo Pants - Black",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-18"
     },
     {
       "name": "Athletic Fit Stretch Suit Pants - Blue Plaid",
