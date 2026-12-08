@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-08T11:44:53.397Z",
+  "lastUpdated": "2026-12-08T12:21:36.656Z",
   "generatedBy": "buildAndPushNewLaunch4 (Apps Script)",
   "counts": {
-    "total": 1834,
+    "total": 1849,
     "newLaunch": 1188,
-    "restock": 646
+    "restock": 661
   },
   "items": [
     {
@@ -682,6 +682,32 @@
       "bpDeliveryDue": ""
     },
     {
+      "parentName": "\"The Rocky'' Powder Blue with White Stripes",
+      "category": "Dress Shirt",
+      "skus": [
+        "SL-DS-ROCKY-3XL",
+        "SL-DS-ROCKY-L",
+        "SL-DS-ROCKY-M",
+        "SL-DS-ROCKY-S",
+        "SL-DS-ROCKY-XL",
+        "SL-DS-ROCKY-XXL"
+      ],
+      "skuCount": 6,
+      "status": "Restock",
+      "totalOnHand": 5,
+      "lastReceivedDate": "2026-07-01",
+      "hasIncoming": true,
+      "poRef": "TAL6091",
+      "isReceived": false,
+      "isDelayed": false,
+      "routingPending": false,
+      "shipment": "Air",
+      "exf": "2026-11-25",
+      "etaToStores": "Mid December",
+      "etaToStoresDate": "2026-12-15",
+      "bpDeliveryDue": "2026-12-08"
+    },
+    {
       "parentName": "Silk Pre-Tied Bow Tie - Black",
       "category": "Ties",
       "skus": [
@@ -701,6 +727,367 @@
       "etaToStores": "End of December",
       "etaToStoresDate": "2026-12-24",
       "bpDeliveryDue": "2026-12-19"
+    },
+    {
+      "parentName": "\"The Cameron\" Solid Ivory",
+      "category": "Dress Shirt",
+      "skus": [
+        "SL-DS-CAMERON-3XL",
+        "SL-DS-CAMERON-L",
+        "SL-DS-CAMERON-M",
+        "SL-DS-CAMERON-S",
+        "SL-DS-CAMERON-XL",
+        "SL-DS-CAMERON-XS",
+        "SL-DS-CAMERON-XXL"
+      ],
+      "skuCount": 7,
+      "status": "Restock",
+      "totalOnHand": 31,
+      "lastReceivedDate": "2026-04-02",
+      "hasIncoming": true,
+      "poRef": "TH3591",
+      "isReceived": false,
+      "isDelayed": false,
+      "routingPending": true,
+      "shipment": "",
+      "exf": "2026-12-12",
+      "etaToStores": "Mid Winter / Late Winter",
+      "etaToStoresDate": "2027-01-01",
+      "bpDeliveryDue": "2026-12-27"
+    },
+    {
+      "parentName": "\"The Cameron\" Solid Ivory",
+      "category": "Dress Shirt",
+      "skus": [
+        "SL-DS-CAMERON-3XL",
+        "SL-DS-CAMERON-L",
+        "SL-DS-CAMERON-M",
+        "SL-DS-CAMERON-S",
+        "SL-DS-CAMERON-XL",
+        "SL-DS-CAMERON-XS",
+        "SL-DS-CAMERON-XXL"
+      ],
+      "skuCount": 7,
+      "status": "Restock",
+      "totalOnHand": 31,
+      "lastReceivedDate": "2026-04-02",
+      "hasIncoming": true,
+      "poRef": "TH3591",
+      "isReceived": false,
+      "isDelayed": false,
+      "routingPending": true,
+      "shipment": "",
+      "exf": "2026-12-12",
+      "etaToStores": "Mid Winter / Late Winter",
+      "etaToStoresDate": "2027-01-01",
+      "bpDeliveryDue": "2026-12-27",
+      "isSiblingClone": true
+    },
+    {
+      "parentName": "\"The Cameron\" Solid Ivory",
+      "category": "Dress Shirt",
+      "skus": [
+        "SL-DS-CAMERON-3XL",
+        "SL-DS-CAMERON-L",
+        "SL-DS-CAMERON-M",
+        "SL-DS-CAMERON-S",
+        "SL-DS-CAMERON-XL",
+        "SL-DS-CAMERON-XS",
+        "SL-DS-CAMERON-XXL"
+      ],
+      "skuCount": 7,
+      "status": "Restock",
+      "totalOnHand": 31,
+      "lastReceivedDate": "2026-04-02",
+      "hasIncoming": true,
+      "poRef": "TH3591",
+      "isReceived": false,
+      "isDelayed": false,
+      "routingPending": true,
+      "shipment": "",
+      "exf": "2026-12-12",
+      "etaToStores": "Mid Winter / Late Winter",
+      "etaToStoresDate": "2027-01-01",
+      "bpDeliveryDue": "2026-12-27",
+      "isSiblingClone": true
+    },
+    {
+      "parentName": "\"The Cameron\" Solid Ivory",
+      "category": "Dress Shirt",
+      "skus": [
+        "SL-DS-CAMERON-3XL",
+        "SL-DS-CAMERON-L",
+        "SL-DS-CAMERON-M",
+        "SL-DS-CAMERON-S",
+        "SL-DS-CAMERON-XL",
+        "SL-DS-CAMERON-XS",
+        "SL-DS-CAMERON-XXL"
+      ],
+      "skuCount": 7,
+      "status": "Restock",
+      "totalOnHand": 31,
+      "lastReceivedDate": "2026-04-02",
+      "hasIncoming": true,
+      "poRef": "TH3591",
+      "isReceived": false,
+      "isDelayed": false,
+      "routingPending": true,
+      "shipment": "",
+      "exf": "2026-12-12",
+      "etaToStores": "Mid Winter / Late Winter",
+      "etaToStoresDate": "2027-01-01",
+      "bpDeliveryDue": "2026-12-27",
+      "isSiblingClone": true
+    },
+    {
+      "parentName": "\"The Cameron\" Solid Ivory",
+      "category": "Dress Shirt",
+      "skus": [
+        "SL-DS-CAMERON-3XL",
+        "SL-DS-CAMERON-L",
+        "SL-DS-CAMERON-M",
+        "SL-DS-CAMERON-S",
+        "SL-DS-CAMERON-XL",
+        "SL-DS-CAMERON-XS",
+        "SL-DS-CAMERON-XXL"
+      ],
+      "skuCount": 7,
+      "status": "Restock",
+      "totalOnHand": 31,
+      "lastReceivedDate": "2026-04-02",
+      "hasIncoming": true,
+      "poRef": "TH3591",
+      "isReceived": false,
+      "isDelayed": false,
+      "routingPending": true,
+      "shipment": "",
+      "exf": "2026-12-12",
+      "etaToStores": "Mid Winter / Late Winter",
+      "etaToStoresDate": "2027-01-01",
+      "bpDeliveryDue": "2026-12-27",
+      "isSiblingClone": true
+    },
+    {
+      "parentName": "\"The Cameron\" Solid Ivory",
+      "category": "Dress Shirt",
+      "skus": [
+        "SL-DS-CAMERON-3XL",
+        "SL-DS-CAMERON-L",
+        "SL-DS-CAMERON-M",
+        "SL-DS-CAMERON-S",
+        "SL-DS-CAMERON-XL",
+        "SL-DS-CAMERON-XS",
+        "SL-DS-CAMERON-XXL"
+      ],
+      "skuCount": 7,
+      "status": "Restock",
+      "totalOnHand": 31,
+      "lastReceivedDate": "2026-04-02",
+      "hasIncoming": true,
+      "poRef": "TH3591",
+      "isReceived": false,
+      "isDelayed": false,
+      "routingPending": true,
+      "shipment": "",
+      "exf": "2026-12-12",
+      "etaToStores": "Mid Winter / Late Winter",
+      "etaToStoresDate": "2027-01-01",
+      "bpDeliveryDue": "2026-12-27",
+      "isSiblingClone": true
+    },
+    {
+      "parentName": "\"The Kelce\" Solid Dark Olive Green",
+      "category": "Dress Shirt",
+      "skus": [
+        "SL-DS-KELCE-3XL",
+        "SL-DS-KELCE-L",
+        "SL-DS-KELCE-M",
+        "SL-DS-KELCE-S",
+        "SL-DS-KELCE-XL",
+        "SL-DS-KELCE-XS",
+        "SL-DS-KELCE-XXL"
+      ],
+      "skuCount": 7,
+      "status": "Restock",
+      "totalOnHand": 336,
+      "lastReceivedDate": "2026-11-09",
+      "hasIncoming": true,
+      "poRef": "TH3591",
+      "isReceived": false,
+      "isDelayed": false,
+      "routingPending": true,
+      "shipment": "",
+      "exf": "2026-12-12",
+      "etaToStores": "Mid Winter / Late Winter",
+      "etaToStoresDate": "2027-01-01",
+      "bpDeliveryDue": "2026-12-27",
+      "isSiblingClone": true
+    },
+    {
+      "parentName": "\"The Kelce\" Solid Dark Olive Green",
+      "category": "Dress Shirt",
+      "skus": [
+        "SL-DS-KELCE-3XL",
+        "SL-DS-KELCE-L",
+        "SL-DS-KELCE-M",
+        "SL-DS-KELCE-S",
+        "SL-DS-KELCE-XL",
+        "SL-DS-KELCE-XS",
+        "SL-DS-KELCE-XXL"
+      ],
+      "skuCount": 7,
+      "status": "Restock",
+      "totalOnHand": 336,
+      "lastReceivedDate": "2026-11-09",
+      "hasIncoming": true,
+      "poRef": "TH3591",
+      "isReceived": false,
+      "isDelayed": false,
+      "routingPending": true,
+      "shipment": "",
+      "exf": "2026-12-12",
+      "etaToStores": "Mid Winter / Late Winter",
+      "etaToStoresDate": "2027-01-01",
+      "bpDeliveryDue": "2026-12-27",
+      "isSiblingClone": true
+    },
+    {
+      "parentName": "\"The Kelce\" Solid Dark Olive Green",
+      "category": "Dress Shirt",
+      "skus": [
+        "SL-DS-KELCE-3XL",
+        "SL-DS-KELCE-L",
+        "SL-DS-KELCE-M",
+        "SL-DS-KELCE-S",
+        "SL-DS-KELCE-XL",
+        "SL-DS-KELCE-XS",
+        "SL-DS-KELCE-XXL"
+      ],
+      "skuCount": 7,
+      "status": "Restock",
+      "totalOnHand": 336,
+      "lastReceivedDate": "2026-11-09",
+      "hasIncoming": true,
+      "poRef": "TH3591",
+      "isReceived": false,
+      "isDelayed": false,
+      "routingPending": true,
+      "shipment": "",
+      "exf": "2026-12-12",
+      "etaToStores": "Mid Winter / Late Winter",
+      "etaToStoresDate": "2027-01-01",
+      "bpDeliveryDue": "2026-12-27",
+      "isSiblingClone": true
+    },
+    {
+      "parentName": "\"The Kelce\" Solid Dark Olive Green",
+      "category": "Dress Shirt",
+      "skus": [
+        "SL-DS-KELCE-3XL",
+        "SL-DS-KELCE-L",
+        "SL-DS-KELCE-M",
+        "SL-DS-KELCE-S",
+        "SL-DS-KELCE-XL",
+        "SL-DS-KELCE-XS",
+        "SL-DS-KELCE-XXL"
+      ],
+      "skuCount": 7,
+      "status": "Restock",
+      "totalOnHand": 336,
+      "lastReceivedDate": "2026-11-09",
+      "hasIncoming": true,
+      "poRef": "TH3591",
+      "isReceived": false,
+      "isDelayed": false,
+      "routingPending": true,
+      "shipment": "",
+      "exf": "2026-12-12",
+      "etaToStores": "Mid Winter / Late Winter",
+      "etaToStoresDate": "2027-01-01",
+      "bpDeliveryDue": "2026-12-27",
+      "isSiblingClone": true
+    },
+    {
+      "parentName": "\"The Kelce\" Solid Dark Olive Green",
+      "category": "Dress Shirt",
+      "skus": [
+        "SL-DS-KELCE-3XL",
+        "SL-DS-KELCE-L",
+        "SL-DS-KELCE-M",
+        "SL-DS-KELCE-S",
+        "SL-DS-KELCE-XL",
+        "SL-DS-KELCE-XS",
+        "SL-DS-KELCE-XXL"
+      ],
+      "skuCount": 7,
+      "status": "Restock",
+      "totalOnHand": 336,
+      "lastReceivedDate": "2026-11-09",
+      "hasIncoming": true,
+      "poRef": "TH3591",
+      "isReceived": false,
+      "isDelayed": false,
+      "routingPending": true,
+      "shipment": "",
+      "exf": "2026-12-12",
+      "etaToStores": "Mid Winter / Late Winter",
+      "etaToStoresDate": "2027-01-01",
+      "bpDeliveryDue": "2026-12-27",
+      "isSiblingClone": true
+    },
+    {
+      "parentName": "\"The Kelce\" Solid Dark Olive Green",
+      "category": "Dress Shirt",
+      "skus": [
+        "SL-DS-KELCE-3XL",
+        "SL-DS-KELCE-L",
+        "SL-DS-KELCE-M",
+        "SL-DS-KELCE-S",
+        "SL-DS-KELCE-XL",
+        "SL-DS-KELCE-XS",
+        "SL-DS-KELCE-XXL"
+      ],
+      "skuCount": 7,
+      "status": "Restock",
+      "totalOnHand": 336,
+      "lastReceivedDate": "2026-11-09",
+      "hasIncoming": true,
+      "poRef": "TH3591",
+      "isReceived": false,
+      "isDelayed": false,
+      "routingPending": true,
+      "shipment": "",
+      "exf": "2026-12-12",
+      "etaToStores": "Mid Winter / Late Winter",
+      "etaToStoresDate": "2027-01-01",
+      "bpDeliveryDue": "2026-12-27",
+      "isSiblingClone": true
+    },
+    {
+      "parentName": "Athletic Fit Stretch Suit Vest - Heathered Blue",
+      "category": "Vests",
+      "skus": [
+        "SL-VEST-006-38",
+        "SL-VEST-006-40",
+        "SL-VEST-006-42",
+        "SL-VEST-006-44",
+        "SL-VEST-006-46",
+        "SL-VEST-006-48"
+      ],
+      "skuCount": 6,
+      "status": "Restock",
+      "totalOnHand": 74,
+      "lastReceivedDate": "2026-10-15",
+      "hasIncoming": true,
+      "poRef": "TH3593",
+      "isReceived": false,
+      "isDelayed": false,
+      "routingPending": true,
+      "shipment": "",
+      "exf": "2026-12-18",
+      "etaToStores": "Mid Winter / Late Winter",
+      "etaToStoresDate": "2027-01-07",
+      "bpDeliveryDue": "2027-01-02"
     },
     {
       "parentName": "\"The Kellen\" Light Blue Mini Patterned",
@@ -4022,6 +4409,34 @@
       "isSiblingClone": true
     },
     {
+      "parentName": "\"The Kelce\" Solid Dark Olive Green",
+      "category": "Dress Shirt",
+      "skus": [
+        "SL-DS-KELCE-3XL",
+        "SL-DS-KELCE-L",
+        "SL-DS-KELCE-M",
+        "SL-DS-KELCE-S",
+        "SL-DS-KELCE-XL",
+        "SL-DS-KELCE-XS",
+        "SL-DS-KELCE-XXL"
+      ],
+      "skuCount": 7,
+      "status": "Restock",
+      "totalOnHand": 336,
+      "lastReceivedDate": "2026-11-09",
+      "hasIncoming": true,
+      "poRef": "TH3619",
+      "isReceived": false,
+      "isDelayed": false,
+      "routingPending": true,
+      "shipment": "",
+      "exf": "2027-01-05",
+      "etaToStores": "Late Winter",
+      "etaToStoresDate": "2027-01-25",
+      "bpDeliveryDue": "2027-01-20",
+      "isSiblingClone": true
+    },
+    {
       "parentName": "\"The Kellen\" Light Blue Mini Patterned",
       "category": "Dress Shirt",
       "skus": [
@@ -6693,32 +7108,6 @@
       "bpDeliveryDue": "2027-01-30"
     },
     {
-      "parentName": "Athletic Fit Stretch Suit Vest - Heathered Blue",
-      "category": "Vests",
-      "skus": [
-        "SL-VEST-006-38",
-        "SL-VEST-006-40",
-        "SL-VEST-006-42",
-        "SL-VEST-006-44",
-        "SL-VEST-006-46",
-        "SL-VEST-006-48"
-      ],
-      "skuCount": 6,
-      "status": "Restock",
-      "totalOnHand": 74,
-      "lastReceivedDate": "2026-10-15",
-      "hasIncoming": true,
-      "poRef": "TH3614",
-      "isReceived": false,
-      "isDelayed": false,
-      "routingPending": true,
-      "shipment": "",
-      "exf": "2027-01-15",
-      "etaToStores": "Late Winter / Early Spring",
-      "etaToStoresDate": "2027-02-04",
-      "bpDeliveryDue": "2027-01-30"
-    },
-    {
       "parentName": "Athletic Fit Shorts - Light Khaki",
       "category": "Shorts",
       "skus": [
@@ -8903,7 +9292,8 @@
       "exf": "2027-01-27",
       "etaToStores": "Late Winter / Early Spring",
       "etaToStoresDate": "2027-02-16",
-      "bpDeliveryDue": "2027-02-11"
+      "bpDeliveryDue": "2027-02-11",
+      "isSiblingClone": true
     },
     {
       "parentName": "\"The Cameron\" Solid Ivory",
@@ -16651,6 +17041,32 @@
       "isSiblingClone": true
     },
     {
+      "parentName": "Swim Trunks - Brown & Black",
+      "category": "Short",
+      "skus": [
+        "SL-SHORT-SWIMBROWNBLACK-3XL",
+        "SL-SHORT-SWIMBROWNBLACK-L",
+        "SL-SHORT-SWIMBROWNBLACK-M",
+        "SL-SHORT-SWIMBROWNBLACK-S",
+        "SL-SHORT-SWIMBROWNBLACK-XL",
+        "SL-SHORT-SWIMBROWNBLACK-XXL"
+      ],
+      "skuCount": 6,
+      "status": "Restock",
+      "totalOnHand": 54,
+      "lastReceivedDate": "2026-07-28",
+      "hasIncoming": true,
+      "poRef": "ED2556",
+      "isReceived": false,
+      "isDelayed": false,
+      "routingPending": true,
+      "shipment": "",
+      "exf": "2027-05-01",
+      "etaToStores": "Late Spring / Early Summer",
+      "etaToStoresDate": "2027-05-21",
+      "bpDeliveryDue": "2027-05-16"
+    },
+    {
       "parentName": "Seersucker Short Sleeve Button Down - Black",
       "category": "SSBD",
       "skus": [
@@ -18583,7 +18999,7 @@
       "exf": "2026-10-14",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-13",
-      "bpDeliveryDue": "2026-12-15"
+      "bpDeliveryDue": "2026-12-11"
     },
     {
       "parentName": "\"The Cleveland'' White with Navy and Light Blue Mini Plaid",
@@ -18609,34 +19025,7 @@
       "exf": "2026-10-14",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-13",
-      "bpDeliveryDue": "2026-12-15",
-      "isSiblingClone": true
-    },
-    {
-      "parentName": "\"The Cleveland'' White with Navy and Light Blue Mini Plaid",
-      "category": "Dress Shirt",
-      "skus": [
-        "SL-DS-CLEVELAND-3XL",
-        "SL-DS-CLEVELAND-L",
-        "SL-DS-CLEVELAND-M",
-        "SL-DS-CLEVELAND-S",
-        "SL-DS-CLEVELAND-XL",
-        "SL-DS-CLEVELAND-XXL"
-      ],
-      "skuCount": 6,
-      "status": "New Launch",
-      "totalOnHand": 0,
-      "lastReceivedDate": "",
-      "hasIncoming": true,
-      "poRef": "TH3526",
-      "isReceived": false,
-      "isDelayed": false,
-      "routingPending": false,
-      "shipment": "Sea",
-      "exf": "2026-10-14",
-      "etaToStores": "Mid December",
-      "etaToStoresDate": "2026-12-13",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-11",
       "isSiblingClone": true
     },
     {
@@ -18663,7 +19052,7 @@
       "exf": "2026-10-14",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-13",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-11",
       "isSiblingClone": true
     },
     {
@@ -18690,7 +19079,7 @@
       "exf": "2026-10-14",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-13",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-11",
       "isSiblingClone": true
     },
     {
@@ -18717,7 +19106,34 @@
       "exf": "2026-10-14",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-13",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-11",
+      "isSiblingClone": true
+    },
+    {
+      "parentName": "\"The Cleveland'' White with Navy and Light Blue Mini Plaid",
+      "category": "Dress Shirt",
+      "skus": [
+        "SL-DS-CLEVELAND-3XL",
+        "SL-DS-CLEVELAND-L",
+        "SL-DS-CLEVELAND-M",
+        "SL-DS-CLEVELAND-S",
+        "SL-DS-CLEVELAND-XL",
+        "SL-DS-CLEVELAND-XXL"
+      ],
+      "skuCount": 6,
+      "status": "New Launch",
+      "totalOnHand": 0,
+      "lastReceivedDate": "",
+      "hasIncoming": true,
+      "poRef": "TH3526",
+      "isReceived": false,
+      "isDelayed": false,
+      "routingPending": false,
+      "shipment": "Sea",
+      "exf": "2026-10-14",
+      "etaToStores": "Mid December",
+      "etaToStoresDate": "2026-12-13",
+      "bpDeliveryDue": "2026-12-11",
       "isSiblingClone": true
     },
     {
@@ -18744,7 +19160,7 @@
       "exf": "2026-10-14",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-13",
-      "bpDeliveryDue": "2026-12-15"
+      "bpDeliveryDue": "2026-12-11"
     },
     {
       "parentName": "\"The Fairway'' Abstract Grey and White Houndstooth",
@@ -18770,34 +19186,7 @@
       "exf": "2026-10-14",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-13",
-      "bpDeliveryDue": "2026-12-15",
-      "isSiblingClone": true
-    },
-    {
-      "parentName": "\"The Fairway'' Abstract Grey and White Houndstooth",
-      "category": "Dress Shirt",
-      "skus": [
-        "SL-DS-FAIRWAY-3XL",
-        "SL-DS-FAIRWAY-L",
-        "SL-DS-FAIRWAY-M",
-        "SL-DS-FAIRWAY-S",
-        "SL-DS-FAIRWAY-XL",
-        "SL-DS-FAIRWAY-XXL"
-      ],
-      "skuCount": 6,
-      "status": "New Launch",
-      "totalOnHand": 0,
-      "lastReceivedDate": "",
-      "hasIncoming": true,
-      "poRef": "TH3526",
-      "isReceived": false,
-      "isDelayed": false,
-      "routingPending": false,
-      "shipment": "Sea",
-      "exf": "2026-10-14",
-      "etaToStores": "Mid December",
-      "etaToStoresDate": "2026-12-13",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-11",
       "isSiblingClone": true
     },
     {
@@ -18824,7 +19213,7 @@
       "exf": "2026-10-14",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-13",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-11",
       "isSiblingClone": true
     },
     {
@@ -18851,7 +19240,7 @@
       "exf": "2026-10-14",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-13",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-11",
       "isSiblingClone": true
     },
     {
@@ -18878,7 +19267,34 @@
       "exf": "2026-10-14",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-13",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-11",
+      "isSiblingClone": true
+    },
+    {
+      "parentName": "\"The Fairway'' Abstract Grey and White Houndstooth",
+      "category": "Dress Shirt",
+      "skus": [
+        "SL-DS-FAIRWAY-3XL",
+        "SL-DS-FAIRWAY-L",
+        "SL-DS-FAIRWAY-M",
+        "SL-DS-FAIRWAY-S",
+        "SL-DS-FAIRWAY-XL",
+        "SL-DS-FAIRWAY-XXL"
+      ],
+      "skuCount": 6,
+      "status": "New Launch",
+      "totalOnHand": 0,
+      "lastReceivedDate": "",
+      "hasIncoming": true,
+      "poRef": "TH3526",
+      "isReceived": false,
+      "isDelayed": false,
+      "routingPending": false,
+      "shipment": "Sea",
+      "exf": "2026-10-14",
+      "etaToStores": "Mid December",
+      "etaToStoresDate": "2026-12-13",
+      "bpDeliveryDue": "2026-12-11",
       "isSiblingClone": true
     },
     {
@@ -18905,7 +19321,7 @@
       "exf": "2026-10-14",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-13",
-      "bpDeliveryDue": "2026-12-15"
+      "bpDeliveryDue": "2026-12-11"
     },
     {
       "parentName": "\"The Legacy'' Dark Brown with White Dots",
@@ -18931,34 +19347,7 @@
       "exf": "2026-10-14",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-13",
-      "bpDeliveryDue": "2026-12-15",
-      "isSiblingClone": true
-    },
-    {
-      "parentName": "\"The Legacy'' Dark Brown with White Dots",
-      "category": "Dress Shirt",
-      "skus": [
-        "SL-DS-LEGACY-3XL",
-        "SL-DS-LEGACY-L",
-        "SL-DS-LEGACY-M",
-        "SL-DS-LEGACY-S",
-        "SL-DS-LEGACY-XL",
-        "SL-DS-LEGACY-XXL"
-      ],
-      "skuCount": 6,
-      "status": "New Launch",
-      "totalOnHand": 0,
-      "lastReceivedDate": "",
-      "hasIncoming": true,
-      "poRef": "TH3526",
-      "isReceived": false,
-      "isDelayed": false,
-      "routingPending": false,
-      "shipment": "Sea",
-      "exf": "2026-10-14",
-      "etaToStores": "Mid December",
-      "etaToStoresDate": "2026-12-13",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-11",
       "isSiblingClone": true
     },
     {
@@ -18985,7 +19374,7 @@
       "exf": "2026-10-14",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-13",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-11",
       "isSiblingClone": true
     },
     {
@@ -19012,7 +19401,7 @@
       "exf": "2026-10-14",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-13",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-11",
       "isSiblingClone": true
     },
     {
@@ -19039,7 +19428,34 @@
       "exf": "2026-10-14",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-13",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-11",
+      "isSiblingClone": true
+    },
+    {
+      "parentName": "\"The Legacy'' Dark Brown with White Dots",
+      "category": "Dress Shirt",
+      "skus": [
+        "SL-DS-LEGACY-3XL",
+        "SL-DS-LEGACY-L",
+        "SL-DS-LEGACY-M",
+        "SL-DS-LEGACY-S",
+        "SL-DS-LEGACY-XL",
+        "SL-DS-LEGACY-XXL"
+      ],
+      "skuCount": 6,
+      "status": "New Launch",
+      "totalOnHand": 0,
+      "lastReceivedDate": "",
+      "hasIncoming": true,
+      "poRef": "TH3526",
+      "isReceived": false,
+      "isDelayed": false,
+      "routingPending": false,
+      "shipment": "Sea",
+      "exf": "2026-10-14",
+      "etaToStores": "Mid December",
+      "etaToStoresDate": "2026-12-13",
+      "bpDeliveryDue": "2026-12-11",
       "isSiblingClone": true
     },
     {
@@ -19066,7 +19482,7 @@
       "exf": "2026-10-14",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-13",
-      "bpDeliveryDue": "2026-12-15"
+      "bpDeliveryDue": "2026-12-11"
     },
     {
       "parentName": "\"The Skyline'' Carolina Blue Pinstripe",
@@ -19092,34 +19508,7 @@
       "exf": "2026-10-14",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-13",
-      "bpDeliveryDue": "2026-12-15",
-      "isSiblingClone": true
-    },
-    {
-      "parentName": "\"The Skyline'' Carolina Blue Pinstripe",
-      "category": "Dress Shirt",
-      "skus": [
-        "SL-DS-SKYLINE-3XL",
-        "SL-DS-SKYLINE-L",
-        "SL-DS-SKYLINE-M",
-        "SL-DS-SKYLINE-S",
-        "SL-DS-SKYLINE-XL",
-        "SL-DS-SKYLINE-XXL"
-      ],
-      "skuCount": 6,
-      "status": "New Launch",
-      "totalOnHand": 0,
-      "lastReceivedDate": "",
-      "hasIncoming": true,
-      "poRef": "TH3526",
-      "isReceived": false,
-      "isDelayed": false,
-      "routingPending": false,
-      "shipment": "Sea",
-      "exf": "2026-10-14",
-      "etaToStores": "Mid December",
-      "etaToStoresDate": "2026-12-13",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-11",
       "isSiblingClone": true
     },
     {
@@ -19146,7 +19535,7 @@
       "exf": "2026-10-14",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-13",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-11",
       "isSiblingClone": true
     },
     {
@@ -19173,7 +19562,7 @@
       "exf": "2026-10-14",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-13",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-11",
       "isSiblingClone": true
     },
     {
@@ -19200,7 +19589,34 @@
       "exf": "2026-10-14",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-13",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-11",
+      "isSiblingClone": true
+    },
+    {
+      "parentName": "\"The Skyline'' Carolina Blue Pinstripe",
+      "category": "Dress Shirt",
+      "skus": [
+        "SL-DS-SKYLINE-3XL",
+        "SL-DS-SKYLINE-L",
+        "SL-DS-SKYLINE-M",
+        "SL-DS-SKYLINE-S",
+        "SL-DS-SKYLINE-XL",
+        "SL-DS-SKYLINE-XXL"
+      ],
+      "skuCount": 6,
+      "status": "New Launch",
+      "totalOnHand": 0,
+      "lastReceivedDate": "",
+      "hasIncoming": true,
+      "poRef": "TH3526",
+      "isReceived": false,
+      "isDelayed": false,
+      "routingPending": false,
+      "shipment": "Sea",
+      "exf": "2026-10-14",
+      "etaToStores": "Mid December",
+      "etaToStoresDate": "2026-12-13",
+      "bpDeliveryDue": "2026-12-11",
       "isSiblingClone": true
     },
     {
@@ -19228,7 +19644,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15"
+      "bpDeliveryDue": "2026-12-24"
     },
     {
       "parentName": "Athletic Fit Stretch Wool Blazer - Brushed Walnut",
@@ -19255,35 +19671,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
-      "isSiblingClone": true
-    },
-    {
-      "parentName": "Athletic Fit Stretch Wool Blazer - Brushed Walnut",
-      "category": "Blazers",
-      "skus": [
-        "SL-BLAZER-BRUSHEDWALNUT-36",
-        "SL-BLAZER-BRUSHEDWALNUT-38",
-        "SL-BLAZER-BRUSHEDWALNUT-40",
-        "SL-BLAZER-BRUSHEDWALNUT-42",
-        "SL-BLAZER-BRUSHEDWALNUT-44",
-        "SL-BLAZER-BRUSHEDWALNUT-46",
-        "SL-BLAZER-BRUSHEDWALNUT-48"
-      ],
-      "skuCount": 7,
-      "status": "New Launch",
-      "totalOnHand": 0,
-      "lastReceivedDate": "",
-      "hasIncoming": true,
-      "poRef": "TAL6079",
-      "isReceived": false,
-      "isDelayed": true,
-      "routingPending": false,
-      "shipment": "Sea",
-      "exf": "2026-09-28",
-      "etaToStores": "Mid December",
-      "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -19311,7 +19699,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -19339,7 +19727,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -19367,7 +19755,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -19395,7 +19783,35 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
+      "isSiblingClone": true
+    },
+    {
+      "parentName": "Athletic Fit Stretch Wool Blazer - Brushed Walnut",
+      "category": "Blazers",
+      "skus": [
+        "SL-BLAZER-BRUSHEDWALNUT-36",
+        "SL-BLAZER-BRUSHEDWALNUT-38",
+        "SL-BLAZER-BRUSHEDWALNUT-40",
+        "SL-BLAZER-BRUSHEDWALNUT-42",
+        "SL-BLAZER-BRUSHEDWALNUT-44",
+        "SL-BLAZER-BRUSHEDWALNUT-46",
+        "SL-BLAZER-BRUSHEDWALNUT-48"
+      ],
+      "skuCount": 7,
+      "status": "New Launch",
+      "totalOnHand": 0,
+      "lastReceivedDate": "",
+      "hasIncoming": true,
+      "poRef": "TAL6079",
+      "isReceived": false,
+      "isDelayed": true,
+      "routingPending": false,
+      "shipment": "Sea",
+      "exf": "2026-09-28",
+      "etaToStores": "Mid December",
+      "etaToStoresDate": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -19423,7 +19839,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15"
+      "bpDeliveryDue": "2026-12-24"
     },
     {
       "parentName": "Athletic Fit Stretch Wool Blazer - Dark Forest Green",
@@ -19450,35 +19866,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
-      "isSiblingClone": true
-    },
-    {
-      "parentName": "Athletic Fit Stretch Wool Blazer - Dark Forest Green",
-      "category": "Blazers",
-      "skus": [
-        "SL-BLAZER-DKFORESTGREEN-36",
-        "SL-BLAZER-DKFORESTGREEN-38",
-        "SL-BLAZER-DKFORESTGREEN-40",
-        "SL-BLAZER-DKFORESTGREEN-42",
-        "SL-BLAZER-DKFORESTGREEN-44",
-        "SL-BLAZER-DKFORESTGREEN-46",
-        "SL-BLAZER-DKFORESTGREEN-48"
-      ],
-      "skuCount": 7,
-      "status": "New Launch",
-      "totalOnHand": 0,
-      "lastReceivedDate": "",
-      "hasIncoming": true,
-      "poRef": "TAL6079",
-      "isReceived": false,
-      "isDelayed": true,
-      "routingPending": false,
-      "shipment": "Sea",
-      "exf": "2026-09-28",
-      "etaToStores": "Mid December",
-      "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -19506,7 +19894,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -19534,7 +19922,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -19562,7 +19950,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -19590,7 +19978,35 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
+      "isSiblingClone": true
+    },
+    {
+      "parentName": "Athletic Fit Stretch Wool Blazer - Dark Forest Green",
+      "category": "Blazers",
+      "skus": [
+        "SL-BLAZER-DKFORESTGREEN-36",
+        "SL-BLAZER-DKFORESTGREEN-38",
+        "SL-BLAZER-DKFORESTGREEN-40",
+        "SL-BLAZER-DKFORESTGREEN-42",
+        "SL-BLAZER-DKFORESTGREEN-44",
+        "SL-BLAZER-DKFORESTGREEN-46",
+        "SL-BLAZER-DKFORESTGREEN-48"
+      ],
+      "skuCount": 7,
+      "status": "New Launch",
+      "totalOnHand": 0,
+      "lastReceivedDate": "",
+      "hasIncoming": true,
+      "poRef": "TAL6079",
+      "isReceived": false,
+      "isDelayed": true,
+      "routingPending": false,
+      "shipment": "Sea",
+      "exf": "2026-09-28",
+      "etaToStores": "Mid December",
+      "etaToStoresDate": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -19618,7 +20034,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15"
+      "bpDeliveryDue": "2026-12-24"
     },
     {
       "parentName": "Athletic Fit Stretch Wool Blazer - Grey with White Chalk Stripe",
@@ -19645,35 +20061,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
-      "isSiblingClone": true
-    },
-    {
-      "parentName": "Athletic Fit Stretch Wool Blazer - Grey with White Chalk Stripe",
-      "category": "Blazers",
-      "skus": [
-        "SL-BLAZER-GREYCHALKSTR-36",
-        "SL-BLAZER-GREYCHALKSTR-38",
-        "SL-BLAZER-GREYCHALKSTR-40",
-        "SL-BLAZER-GREYCHALKSTR-42",
-        "SL-BLAZER-GREYCHALKSTR-44",
-        "SL-BLAZER-GREYCHALKSTR-46",
-        "SL-BLAZER-GREYCHALKSTR-48"
-      ],
-      "skuCount": 7,
-      "status": "New Launch",
-      "totalOnHand": 0,
-      "lastReceivedDate": "",
-      "hasIncoming": true,
-      "poRef": "TAL6079",
-      "isReceived": false,
-      "isDelayed": true,
-      "routingPending": false,
-      "shipment": "Sea",
-      "exf": "2026-09-28",
-      "etaToStores": "Mid December",
-      "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -19701,7 +20089,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -19729,7 +20117,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -19757,7 +20145,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -19785,7 +20173,35 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
+      "isSiblingClone": true
+    },
+    {
+      "parentName": "Athletic Fit Stretch Wool Blazer - Grey with White Chalk Stripe",
+      "category": "Blazers",
+      "skus": [
+        "SL-BLAZER-GREYCHALKSTR-36",
+        "SL-BLAZER-GREYCHALKSTR-38",
+        "SL-BLAZER-GREYCHALKSTR-40",
+        "SL-BLAZER-GREYCHALKSTR-42",
+        "SL-BLAZER-GREYCHALKSTR-44",
+        "SL-BLAZER-GREYCHALKSTR-46",
+        "SL-BLAZER-GREYCHALKSTR-48"
+      ],
+      "skuCount": 7,
+      "status": "New Launch",
+      "totalOnHand": 0,
+      "lastReceivedDate": "",
+      "hasIncoming": true,
+      "poRef": "TAL6079",
+      "isReceived": false,
+      "isDelayed": true,
+      "routingPending": false,
+      "shipment": "Sea",
+      "exf": "2026-09-28",
+      "etaToStores": "Mid December",
+      "etaToStoresDate": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -19815,7 +20231,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15"
+      "bpDeliveryDue": "2026-12-24"
     },
     {
       "parentName": "Athletic Fit Stretch Suit Wool Pants - Brushed Walnut",
@@ -19844,37 +20260,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
-      "isSiblingClone": true
-    },
-    {
-      "parentName": "Athletic Fit Stretch Suit Wool Pants - Brushed Walnut",
-      "category": "Dress Pants",
-      "skus": [
-        "SL-PANT-BRUSHEDWALNUT-29",
-        "SL-PANT-BRUSHEDWALNUT-30",
-        "SL-PANT-BRUSHEDWALNUT-31",
-        "SL-PANT-BRUSHEDWALNUT-32",
-        "SL-PANT-BRUSHEDWALNUT-33",
-        "SL-PANT-BRUSHEDWALNUT-34",
-        "SL-PANT-BRUSHEDWALNUT-36",
-        "SL-PANT-BRUSHEDWALNUT-38",
-        "SL-PANT-BRUSHEDWALNUT-40"
-      ],
-      "skuCount": 9,
-      "status": "New Launch",
-      "totalOnHand": 0,
-      "lastReceivedDate": "",
-      "hasIncoming": true,
-      "poRef": "TAL6081",
-      "isReceived": false,
-      "isDelayed": true,
-      "routingPending": false,
-      "shipment": "Sea",
-      "exf": "2026-09-28",
-      "etaToStores": "Mid December",
-      "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -19904,7 +20290,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -19934,7 +20320,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -19964,7 +20350,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -19994,7 +20380,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20024,7 +20410,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20054,7 +20440,37 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
+      "isSiblingClone": true
+    },
+    {
+      "parentName": "Athletic Fit Stretch Suit Wool Pants - Brushed Walnut",
+      "category": "Dress Pants",
+      "skus": [
+        "SL-PANT-BRUSHEDWALNUT-29",
+        "SL-PANT-BRUSHEDWALNUT-30",
+        "SL-PANT-BRUSHEDWALNUT-31",
+        "SL-PANT-BRUSHEDWALNUT-32",
+        "SL-PANT-BRUSHEDWALNUT-33",
+        "SL-PANT-BRUSHEDWALNUT-34",
+        "SL-PANT-BRUSHEDWALNUT-36",
+        "SL-PANT-BRUSHEDWALNUT-38",
+        "SL-PANT-BRUSHEDWALNUT-40"
+      ],
+      "skuCount": 9,
+      "status": "New Launch",
+      "totalOnHand": 0,
+      "lastReceivedDate": "",
+      "hasIncoming": true,
+      "poRef": "TAL6081",
+      "isReceived": false,
+      "isDelayed": true,
+      "routingPending": false,
+      "shipment": "Sea",
+      "exf": "2026-09-28",
+      "etaToStores": "Mid December",
+      "etaToStoresDate": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20084,7 +20500,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15"
+      "bpDeliveryDue": "2026-12-24"
     },
     {
       "parentName": "Athletic Fit Stretch Suit Wool Pants - Dark Forest Green",
@@ -20113,37 +20529,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
-      "isSiblingClone": true
-    },
-    {
-      "parentName": "Athletic Fit Stretch Suit Wool Pants - Dark Forest Green",
-      "category": "Dress Pants",
-      "skus": [
-        "SL-PANT-DKFORESTGREEN-29",
-        "SL-PANT-DKFORESTGREEN-30",
-        "SL-PANT-DKFORESTGREEN-31",
-        "SL-PANT-DKFORESTGREEN-32",
-        "SL-PANT-DKFORESTGREEN-33",
-        "SL-PANT-DKFORESTGREEN-34",
-        "SL-PANT-DKFORESTGREEN-36",
-        "SL-PANT-DKFORESTGREEN-38",
-        "SL-PANT-DKFORESTGREEN-40"
-      ],
-      "skuCount": 9,
-      "status": "New Launch",
-      "totalOnHand": 0,
-      "lastReceivedDate": "",
-      "hasIncoming": true,
-      "poRef": "TAL6081",
-      "isReceived": false,
-      "isDelayed": true,
-      "routingPending": false,
-      "shipment": "Sea",
-      "exf": "2026-09-28",
-      "etaToStores": "Mid December",
-      "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20173,7 +20559,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20203,7 +20589,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20233,7 +20619,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20263,7 +20649,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20293,7 +20679,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20323,7 +20709,37 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
+      "isSiblingClone": true
+    },
+    {
+      "parentName": "Athletic Fit Stretch Suit Wool Pants - Dark Forest Green",
+      "category": "Dress Pants",
+      "skus": [
+        "SL-PANT-DKFORESTGREEN-29",
+        "SL-PANT-DKFORESTGREEN-30",
+        "SL-PANT-DKFORESTGREEN-31",
+        "SL-PANT-DKFORESTGREEN-32",
+        "SL-PANT-DKFORESTGREEN-33",
+        "SL-PANT-DKFORESTGREEN-34",
+        "SL-PANT-DKFORESTGREEN-36",
+        "SL-PANT-DKFORESTGREEN-38",
+        "SL-PANT-DKFORESTGREEN-40"
+      ],
+      "skuCount": 9,
+      "status": "New Launch",
+      "totalOnHand": 0,
+      "lastReceivedDate": "",
+      "hasIncoming": true,
+      "poRef": "TAL6081",
+      "isReceived": false,
+      "isDelayed": true,
+      "routingPending": false,
+      "shipment": "Sea",
+      "exf": "2026-09-28",
+      "etaToStores": "Mid December",
+      "etaToStoresDate": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20353,7 +20769,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15"
+      "bpDeliveryDue": "2026-12-24"
     },
     {
       "parentName": "Athletic Fit Stretch Suit Wool Pants - Grey with White Chalk Stripe",
@@ -20382,7 +20798,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20412,7 +20828,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20442,7 +20858,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20472,7 +20888,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20502,7 +20918,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20532,7 +20948,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20562,7 +20978,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20592,7 +21008,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20618,7 +21034,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15"
+      "bpDeliveryDue": "2026-12-24"
     },
     {
       "parentName": "Athletic Fit Stretch Wool Blazer - Brushed Walnut - Short",
@@ -20643,33 +21059,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
-      "isSiblingClone": true
-    },
-    {
-      "parentName": "Athletic Fit Stretch Wool Blazer - Brushed Walnut - Short",
-      "category": "Short Blazers",
-      "skus": [
-        "SL-BLAZER-BRUSHEDWALNUT-38SHORT",
-        "SL-BLAZER-BRUSHEDWALNUT-40SHORT",
-        "SL-BLAZER-BRUSHEDWALNUT-42SHORT",
-        "SL-BLAZER-BRUSHEDWALNUT-44SHORT",
-        "SL-BLAZER-BRUSHEDWALNUT-46SHORT"
-      ],
-      "skuCount": 5,
-      "status": "New Launch",
-      "totalOnHand": 0,
-      "lastReceivedDate": "",
-      "hasIncoming": true,
-      "poRef": "TAL6080",
-      "isReceived": false,
-      "isDelayed": true,
-      "routingPending": false,
-      "shipment": "Sea",
-      "exf": "2026-09-28",
-      "etaToStores": "Mid December",
-      "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20695,7 +21085,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20721,7 +21111,33 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
+      "isSiblingClone": true
+    },
+    {
+      "parentName": "Athletic Fit Stretch Wool Blazer - Brushed Walnut - Short",
+      "category": "Short Blazers",
+      "skus": [
+        "SL-BLAZER-BRUSHEDWALNUT-38SHORT",
+        "SL-BLAZER-BRUSHEDWALNUT-40SHORT",
+        "SL-BLAZER-BRUSHEDWALNUT-42SHORT",
+        "SL-BLAZER-BRUSHEDWALNUT-44SHORT",
+        "SL-BLAZER-BRUSHEDWALNUT-46SHORT"
+      ],
+      "skuCount": 5,
+      "status": "New Launch",
+      "totalOnHand": 0,
+      "lastReceivedDate": "",
+      "hasIncoming": true,
+      "poRef": "TAL6080",
+      "isReceived": false,
+      "isDelayed": true,
+      "routingPending": false,
+      "shipment": "Sea",
+      "exf": "2026-09-28",
+      "etaToStores": "Mid December",
+      "etaToStoresDate": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20747,7 +21163,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15"
+      "bpDeliveryDue": "2026-12-24"
     },
     {
       "parentName": "Athletic Fit Stretch Wool Blazer - Dark Forest Green - Short",
@@ -20772,33 +21188,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
-      "isSiblingClone": true
-    },
-    {
-      "parentName": "Athletic Fit Stretch Wool Blazer - Dark Forest Green - Short",
-      "category": "Short Blazers",
-      "skus": [
-        "SL-BLAZER-DKFORESTGREEN-38SHORT",
-        "SL-BLAZER-DKFORESTGREEN-40SHORT",
-        "SL-BLAZER-DKFORESTGREEN-42SHORT",
-        "SL-BLAZER-DKFORESTGREEN-44SHORT",
-        "SL-BLAZER-DKFORESTGREEN-46SHORT"
-      ],
-      "skuCount": 5,
-      "status": "New Launch",
-      "totalOnHand": 0,
-      "lastReceivedDate": "",
-      "hasIncoming": true,
-      "poRef": "TAL6080",
-      "isReceived": false,
-      "isDelayed": true,
-      "routingPending": false,
-      "shipment": "Sea",
-      "exf": "2026-09-28",
-      "etaToStores": "Mid December",
-      "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20824,7 +21214,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20850,7 +21240,33 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
+      "isSiblingClone": true
+    },
+    {
+      "parentName": "Athletic Fit Stretch Wool Blazer - Dark Forest Green - Short",
+      "category": "Short Blazers",
+      "skus": [
+        "SL-BLAZER-DKFORESTGREEN-38SHORT",
+        "SL-BLAZER-DKFORESTGREEN-40SHORT",
+        "SL-BLAZER-DKFORESTGREEN-42SHORT",
+        "SL-BLAZER-DKFORESTGREEN-44SHORT",
+        "SL-BLAZER-DKFORESTGREEN-46SHORT"
+      ],
+      "skuCount": 5,
+      "status": "New Launch",
+      "totalOnHand": 0,
+      "lastReceivedDate": "",
+      "hasIncoming": true,
+      "poRef": "TAL6080",
+      "isReceived": false,
+      "isDelayed": true,
+      "routingPending": false,
+      "shipment": "Sea",
+      "exf": "2026-09-28",
+      "etaToStores": "Mid December",
+      "etaToStoresDate": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20876,7 +21292,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15"
+      "bpDeliveryDue": "2026-12-24"
     },
     {
       "parentName": "Athletic Fit Stretch Wool Blazer - Grey with White Chalk Stripe - Short",
@@ -20901,7 +21317,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20927,7 +21343,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20953,7 +21369,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
@@ -20979,7 +21395,7 @@
       "exf": "2026-09-28",
       "etaToStores": "Mid December",
       "etaToStoresDate": "2026-12-15",
-      "bpDeliveryDue": "2026-12-15",
+      "bpDeliveryDue": "2026-12-24",
       "isSiblingClone": true
     },
     {
