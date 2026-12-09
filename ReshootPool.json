@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-08T12:22:20.384Z",
-  "count": 445,
+  "lastUpdated": "2026-12-09T11:53:20.271Z",
+  "count": 446,
   "products": [
     {
       "name": "Athletic Fit Stretch Suit Pants - Black",
@@ -132,7 +132,7 @@
       "name": "\"The Jameson\" Mini Navy Dot Print",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-09"
+      "restock": "2026-11-30"
     },
     {
       "name": "\"The Smokey\" Solid White With Olive Accents",
@@ -174,7 +174,7 @@
       "name": "\"The Javier\" Pale Blue",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-09"
+      "restock": "2026-11-10"
     },
     {
       "name": "\"The Melrose\" Light Purple Weave",
@@ -186,7 +186,7 @@
       "name": "\"The Morrison\" Blue & White Mini Pattern",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-09"
+      "restock": "2026-11-27"
     },
     {
       "name": "\"The Peter\" Light Blue Weave",
@@ -198,37 +198,37 @@
       "name": "The Solid White Tuxedo Shirt",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-09"
+      "restock": "2026-11-27"
     },
     {
       "name": "\"The Springer\" Solid White",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-09"
+      "restock": "2026-11-10"
     },
     {
       "name": "\"The Von\" Solid Black",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-09"
+      "restock": "2026-11-10"
     },
     {
       "name": "\"The Leonardo\" Solid White With Tortoise Shell Buttons",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-09"
+      "restock": "2026-11-13"
     },
     {
       "name": "\"The Vance\" Springer Limited Edition with Shadow Grey Accents",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-09"
+      "restock": "2026-11-12"
     },
     {
       "name": "\"The Springer\" Solid White - Classic Fit",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-09"
+      "restock": "2026-11-24"
     },
     {
       "name": "\"The Boylston\" Navy with White Polka Dots - Classic Fit",
@@ -258,7 +258,7 @@
       "name": "\"The Javier\" Pale Blue - Classic Fit",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-09"
+      "restock": "2026-11-24"
     },
     {
       "name": "\"The Melrose'' Light Purple - Classic Fit",
@@ -276,7 +276,7 @@
       "name": "\"The Briggs'' Solid White with Light Blue Accents - Classic Fit",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-09"
+      "restock": "2026-11-24"
     },
     {
       "name": "\"The Baxter'' Blue Mini Line Patterned Windowpane - Classic Fit",
@@ -288,7 +288,7 @@
       "name": "\"The Kelce'' Solid Dark Olive Green - Classic Fit",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-09"
+      "restock": "2026-11-24"
     },
     {
       "name": "\"The Peter'' Light Blue Weave - Classic Fit",
@@ -456,7 +456,7 @@
       "name": "\"The Briggs\" Solid White with Light Blue Accents",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-09"
+      "restock": "2026-11-12"
     },
     {
       "name": "\"The Herbert\" Solid Pink",
@@ -600,7 +600,7 @@
       "name": "\"The Springer\" Limited Edition: White with Navy Accents",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-09"
+      "restock": "2026-11-10"
     },
     {
       "name": "Pocket Square - Pink",
@@ -771,52 +771,9 @@
       "restock": "2026-11-10"
     },
     {
-      "name": "Brushed Mid-Weight Short Sleeve Crewneck - Black",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-09"
-    },
-    {
-      "name": "Brushed Mid-Weight Short Sleeve Crewneck - White",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-09"
-    },
-    {
-      "name": "Brushed Mid-Weight Short Sleeve Crewneck - Dark Brown",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-09"
-    },
-    {
-      "name": "\"The Jameson\" Mini Navy Dot - Classic Fit",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-09"
-    },
-    {
-      "name": "\"The Von\" Solid Black - Classic Fit",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-09"
-    },
-    {
-      "name": "\"The Leonardo'' Solid White With Tortoise Shell Buttons - Classic Fit",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-09"
-    },
-    {
-      "name": "\"The Kelce\" Solid Dark Olive Green",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-09"
-    },
-    {
-      "name": "\"The Watertown\" White & Light Blue Mini Windowpane",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-09"
+      "name": "Trimmer",
+      "recentRestock": false,
+      "hasPO": true
     },
     {
       "name": "Athletic Fit Stretch Tech Pant - Black",
@@ -854,31 +811,6 @@
       "hasPO": true
     },
     {
-      "name": "\"The Springer\" Limited Edition: White with Navy Accents - Classic Fit",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Howard\" Solid Navy",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Winchester\" Pink Weave",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Rocky'' Powder Blue with White Stripes",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Winchester'' Pink Weave - Classic Fit",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "\"The Topper'' Navy Bengal Stripe",
       "recentRestock": false,
       "hasPO": true
@@ -904,6 +836,26 @@
       "hasPO": true
     },
     {
+      "name": "\"The Winchester'' Pink Weave - Classic Fit",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Jameson\" Mini Navy Dot - Classic Fit",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Leonardo'' Solid White With Tortoise Shell Buttons - Classic Fit",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Von\" Solid Black - Classic Fit",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "\"The Fairway'' Abstract Grey and White Houndstooth",
       "recentRestock": false,
       "hasPO": true
@@ -920,6 +872,51 @@
     },
     {
       "name": "\"The Legacy'' Dark Brown with White Dots",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Springer\" Limited Edition: White with Navy Accents - Classic Fit",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Heathered Navy",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Heathered Grey - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Lightweight Heathered Light Grey - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Navy - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Tuxedo Jacket - Navy with Peak Lapel",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Black Knot Cuff Links",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Mother of Pearl Cuff Links",
       "recentRestock": false,
       "hasPO": true
     },
@@ -969,87 +966,7 @@
       "hasPO": true
     },
     {
-      "name": "Black Knot Cuff Links",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Mother of Pearl Cuff Links",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Tuxedo Jacket - Navy with Peak Lapel",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Heathered Grey - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Lightweight Heathered Light Grey - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Navy - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Black",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Heathered Navy",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "\"The Herbert\" Solid Pink - Classic fit",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Suit Pants - Stone Blue with Navy Windowpane",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Suit Pants - Spruce Green and White Windowpane",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Suit Pants - Midnight Charcoal with Light Grey Windowpane",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Suit Pants - Grey and Charcoal Microcheck",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Stone Blue with Navy Windowpane - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Spruce Green and White Windowpane - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Midnight Charcoal with Light Grey Windowpane - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Grey and Charcoal Microcheck - Short",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1074,6 +991,46 @@
       "hasPO": true
     },
     {
+      "name": "Athletic Fit Stretch Blazer - Stone Blue with Navy Windowpane - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Spruce Green and White Windowpane - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Midnight Charcoal with Light Grey Windowpane - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Grey and Charcoal Microcheck - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Pants - Stone Blue with Navy Windowpane",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Pants - Spruce Green and White Windowpane",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Pants - Midnight Charcoal with Light Grey Windowpane",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Pants - Grey and Charcoal Microcheck",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "Red Woven Silk Tie",
       "recentRestock": false,
       "hasPO": true
@@ -1094,17 +1051,17 @@
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Suit Wool Pants - Dark Forest Green",
+      "name": "Athletic Fit Stretch Wool Blazer - Dark Forest Green",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Suit Wool Pants - Grey with White Chalk Stripe",
+      "name": "Athletic Fit Stretch Wool Blazer - Grey with White Chalk Stripe",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Suit Wool Pants - Brushed Walnut",
+      "name": "Athletic Fit Stretch Wool Blazer - Brushed Walnut",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1124,32 +1081,17 @@
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Wool Blazer - Dark Forest Green",
+      "name": "Athletic Fit Stretch Suit Wool Pants - Dark Forest Green",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Wool Blazer - Grey with White Chalk Stripe",
+      "name": "Athletic Fit Stretch Suit Wool Pants - Grey with White Chalk Stripe",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Wool Blazer - Brushed Walnut",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Tech Pant - Charcoal",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Tech Pant - Olive",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Heathered Light Blue - Short",
+      "name": "Athletic Fit Stretch Suit Wool Pants - Brushed Walnut",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1164,17 +1106,42 @@
       "hasPO": true
     },
     {
+      "name": "Athletic Fit Stretch Blazer - Heathered Light Blue - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Tech Pant - Charcoal",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Tech Pant - Olive",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Howard\" Solid Navy",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Kelce\" Solid Dark Olive Green",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Watertown\" White & Light Blue Mini Windowpane",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Winchester\" Pink Weave",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "\"The Cameron\" Solid Ivory",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Lightweight Heathered Bamboo",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Tuxedo Jacket - Navy with Shawl Lapel",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1190,6 +1157,26 @@
     },
     {
       "name": "\"The Aston\" Navy Pique Casual Button Down",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Tuxedo Jacket - Navy with Shawl Lapel",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Lightweight Heathered Bamboo",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Fletcher'' Navy with Burgundy Windowpane",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Jagger'' Grey with Navy Big Gingham",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1214,22 +1201,7 @@
       "hasPO": true
     },
     {
-      "name": "\"The Fletcher'' Navy with Burgundy Windowpane",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Jagger'' Grey with Navy Big Gingham",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Athletic Fit Stretch Blazer - Heathered Maroon - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Sinclair\" Heathered Cream Short Sleeve Crewneck",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1240,6 +1212,11 @@
     },
     {
       "name": "\"The Taylor\" White Short Sleeve Crewneck",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Sinclair\" Heathered Cream Short Sleeve Crewneck",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1274,21 +1251,6 @@
       "hasPO": true
     },
     {
-      "name": "Performance Cotton Twill 5 Pocket Pant - Brown",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Performance Cotton Twill 5 Pocket Pant - Light Grey",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Brushed Mid-Weight Short Sleeve Crewneck - Navy",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Performance Cotton Twill 5 Pocket Pant - Tan",
       "recentRestock": false,
       "hasPO": true
@@ -1304,17 +1266,77 @@
       "hasPO": true
     },
     {
-      "name": "Linen Dress Shirt - Brown",
+      "name": "Brushed Mid-Weight Short Sleeve Crewneck - Black",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Linen Dress Shirt - Navy",
+      "name": "Brushed Mid-Weight Short Sleeve Crewneck - White",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Linen Dress Shirt - White",
+      "name": "Brushed Mid-Weight Short Sleeve Crewneck - Dark Brown",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Brushed Mid-Weight Short Sleeve Crewneck - Navy",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Performance Cotton Twill 5 Pocket Pant - Brown",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Performance Cotton Twill 5 Pocket Pant - Light Grey",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Heathered Forest Green - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Bronzed Brown Big Windowpane - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Heathered Cappuccino Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Pants - Heathered Cappuccino",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Pants - Bronzed Brown Big Windowpane",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Pants - Heathered Forest Green",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Heathered Forest Green",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Heathered Cappuccino",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Bronzed Brown Big Windowpane",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1339,47 +1361,32 @@
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Blazer - Heathered Forest Green",
+      "name": "Linen Dress Shirt - Brown",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Blazer - Heathered Cappuccino",
+      "name": "Linen Dress Shirt - Navy",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Blazer - Bronzed Brown Big Windowpane",
+      "name": "Linen Dress Shirt - White",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Suit Pants - Heathered Cappuccino",
+      "name": "Athletic Fit Stretch Blazer - Lightweight Heathered Light Grey",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Suit Pants - Bronzed Brown Big Windowpane",
+      "name": "\"The Bellamy\" Business Blue - Classic Fit",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Pants - Heathered Forest Green",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Heathered Forest Green - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Bronzed Brown Big Windowpane - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Heathered Cappuccino Short",
+      "name": "\"The Westfield'' Solid Sage Green - Classic Fit",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1399,17 +1406,12 @@
       "hasPO": true
     },
     {
-      "name": "\"The Bellamy\" Business Blue - Classic Fit",
+      "name": "Athletic Fit Stretch Tech Pant - White",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "\"The Westfield'' Solid Sage Green - Classic Fit",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Lightweight Heathered Light Grey",
+      "name": "Athletic Fit Stretch Tech Pant - Light Blue",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1429,12 +1431,12 @@
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Tech Pant - White",
+      "name": "\"The Dylan\" Sky Blue Pique Button Down",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Tech Pant - Light Blue",
+      "name": "\"The Mark\" White Pique Button Down",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1454,32 +1456,42 @@
       "hasPO": true
     },
     {
-      "name": "\"The Dylan\" Sky Blue Pique Button Down",
+      "name": "Athletic Fit Stretch Pants - Black Seersucker",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "\"The Mark\" White Pique Button Down",
+      "name": "Athletic Fit Stretch Pants - Grey & White Seersucker",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Suspenders",
+      "name": "Brushed Mid-Weight Long Sleeve Henley - Black",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Tuxedo Jacket - Solid Cream with White Shawl Lapel",
+      "name": "Brushed Mid-Weight Long Sleeve Henley - White",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Tuxedo Jacket - Double Breasted Solid Black with Peak Lapel",
+      "name": "Athletic fit Stretch Suit Vest - Heathered Light Blue",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Tuxedo Jacket - Black with Shawl Lapel",
+      "name": "Athletic fit Stretch Suit Vest - Heathered Navy",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Stretch Linen Short - Navy",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Stretch Linen Short - Tan",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1499,47 +1511,22 @@
       "hasPO": true
     },
     {
-      "name": "Stretch Linen Short - Navy",
+      "name": "Athletic Fit Stretch Tuxedo Jacket - Solid Cream with White Shawl Lapel",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Stretch Linen Short - Tan",
+      "name": "Athletic Fit Stretch Tuxedo Jacket - Double Breasted Solid Black with Peak Lapel",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic fit Stretch Suit Vest - Heathered Light Blue",
+      "name": "Athletic Fit Stretch Tuxedo Jacket - Black with Shawl Lapel",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic fit Stretch Suit Vest - Heathered Navy",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Brushed Mid-Weight Long Sleeve Henley - Black",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Brushed Mid-Weight Long Sleeve Henley - White",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Pants - Black Seersucker",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Pants - Grey & White Seersucker",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Navy with White Dots Woven Silk Tie",
+      "name": "Suspenders",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1570,6 +1557,106 @@
     },
     {
       "name": "Athletic Fit Shorts - Navy",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Navy with White Dots Woven Silk Tie",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Renegade'' Sport Shirt - Black & Grey Mini Geo Print",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Frankfort'' Sport Shirt - Navy with White Plaid",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Eddie'' Sport Shirt - Maroon and Grey Big Gingham",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Matt\" Sky Blue Pique Polo",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Noah\" White Pique Polo",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Harden\" Navy Pique Polo",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Seersucker Polo - Army Green",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Seersucker Polo - Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Seersucker Polo - Navy",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Seersucker Short Sleeve Button Down - Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Seersucker Short Sleeve Button Down - Grey & White",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Seersucker Short Sleeve Button Down - Plum",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Two-Toned Knit Polo - Black and Charcoal",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Two-Toned Knit Polo - Brown and Navy",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Two-Toned Knit Polo - Light Grey and Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Wide Ribbed Lightweight Merino Short Sleeve Button Down - Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Wide Ribbed Lightweight Merino Short Sleeve Button Down - Grey",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Wide Ribbed Lightweight Merino Short Sleeve Button Down - Navy",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Derby\" Sport Shirt - Light Grey Striped Herringbone",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1614,101 +1701,6 @@
       "hasPO": true
     },
     {
-      "name": "\"The Derby\" Sport Shirt - Light Grey Striped Herringbone",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Wide Ribbed Lightweight Merino Short Sleeve Button Down - Black",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Wide Ribbed Lightweight Merino Short Sleeve Button Down - Grey",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Wide Ribbed Lightweight Merino Short Sleeve Button Down - Navy",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Two-Toned Knit Polo - Black and Charcoal",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Two-Toned Knit Polo - Brown and Navy",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Two-Toned Knit Polo - Light Grey and Black",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Seersucker Short Sleeve Button Down - Black",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Seersucker Short Sleeve Button Down - Grey & White",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Seersucker Short Sleeve Button Down - Plum",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Seersucker Polo - Army Green",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Seersucker Polo - Black",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Seersucker Polo - Navy",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Matt\" Sky Blue Pique Polo",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Noah\" White Pique Polo",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Harden\" Navy Pique Polo",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Renegade'' Sport Shirt - Black & Grey Mini Geo Print",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Frankfort'' Sport Shirt - Navy with White Plaid",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Eddie'' Sport Shirt - Maroon and Grey Big Gingham",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Casual Stretch Belt - Black",
       "recentRestock": false,
       "hasPO": true
@@ -1735,6 +1727,116 @@
     },
     {
       "name": "\"The Hunter\" Navy",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Armstrong'' Olive Pique Short Sleeve Button Down",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Kendric\" White Pique Short Sleeve Button Down",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Capri\" Sky Blue Pique Short Sleeve Button Down",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Deke'' Navy Pique Short Sleeve Button Down",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Textured Knit Cashmere Polo - Sand",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Textured Knit Cashmere Polo - Brown",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Textured Knit Cashmere Polo - Grey",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Textured Knit Cashmere Polo - White",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Textured Knit Cashmere Polo - Dusty Mulberry",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Textured Knit Cashmere Polo - Pine",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Shorts - Dark Brown",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Shorts - Dark Olive",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Keaton\" Dark Olive Pique Casual Button Down",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Sienna\" Light Pink Pique Casual Button Down",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Collared Sweater Bomber - Black and Charcoal",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Collared Sweater Bomber - Tan and Cream",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Light Blue Mini Houndstooth",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Champagne Woven Silk Tie",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Silk Tie - Solid Dark Tan",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Silk Tie - Mid Blue",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Navy & White Woven Silk Tie",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Silk Tie - Light Blue & Grey Cross Check",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1779,111 +1881,6 @@
       "hasPO": true
     },
     {
-      "name": "Champagne Woven Silk Tie",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Silk Tie - Solid Dark Tan",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Silk Tie - Mid Blue",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Navy & White Woven Silk Tie",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Silk Tie - Light Blue & Grey Cross Check",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Light Blue Mini Houndstooth",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Collared Sweater Bomber - Black and Charcoal",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Collared Sweater Bomber - Tan and Cream",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Keaton\" Dark Olive Pique Casual Button Down",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Sienna\" Light Pink Pique Casual Button Down",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Shorts - Dark Brown",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Shorts - Dark Olive",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Textured Knit Cashmere Polo - Sand",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Textured Knit Cashmere Polo - Brown",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Textured Knit Cashmere Polo - Grey",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Textured Knit Cashmere Polo - White",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Textured Knit Cashmere Polo - Dusty Mulberry",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Armstrong'' Olive Pique Short Sleeve Button Down",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Kendric\" White Pique Short Sleeve Button Down",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Capri\" Sky Blue Pique Short Sleeve Button Down",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Deke'' Navy Pique Short Sleeve Button Down",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Tech Ribbed Quarter Zip - Light Olive",
       "recentRestock": false,
       "hasPO": true
@@ -1894,97 +1891,22 @@
       "hasPO": true
     },
     {
-      "name": "Mid-Weight Ribbed Quarter Zip - Black",
+      "name": "Athletic fit Stretch Jeans - Light Blue",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Mid-Weight Ribbed Quarter Zip - Grey",
+      "name": "Textured Knit Short Sleeve Button Down - Tan",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "\"The Loveland\" Olive and Black Bengal Mini Stripe",
+      "name": "Textured Knit Short Sleeve Button Down - Navy",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "\"The Hardy\" Brown with Light Brown Geo Squares",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Colton\" Navy & White Abstract",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Forbes\" Solid Black",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Rosedale\" Deep Olive with Green Geo Squares",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Hartford\" Navy Short Sleeve Crewneck",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Linen Short Sleeve Button Down - Navy",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Linen Short Sleeve Button Down - Olive",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Linen Short Sleeve Button Down - White",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Ribbed Knit Long Sleeve Polo - Black",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Ribbed Knit Long Sleeve Polo - Stone",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Shorts - White",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Knit Tipped Polo - Sage with White",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Knit Tipped Polo - Sand with Brown",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Knit Tipped Polo - Charcoal with Light Grey",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Lightweight Knit Buttonless Polo - Burgundy",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Lightweight Knit Buttonless Polo - Sand",
+      "name": "Textured Knit Short Sleeve Button Down - Charcoal",
       "recentRestock": false,
       "hasPO": true
     },
@@ -2009,22 +1931,97 @@
       "hasPO": true
     },
     {
-      "name": "Textured Knit Short Sleeve Button Down - Tan",
+      "name": "Lightweight Knit Buttonless Polo - Burgundy",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Textured Knit Short Sleeve Button Down - Navy",
+      "name": "Lightweight Knit Buttonless Polo - Sand",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Textured Knit Short Sleeve Button Down - Charcoal",
+      "name": "Knit Tipped Polo - Sage with White",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic fit Stretch Jeans - Light Blue",
+      "name": "Knit Tipped Polo - Sand with Brown",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Knit Tipped Polo - Charcoal with Light Grey",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Shorts - White",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Ribbed Knit Long Sleeve Polo - Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Ribbed Knit Long Sleeve Polo - Stone",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Linen Short Sleeve Button Down - Navy",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Linen Short Sleeve Button Down - Olive",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Linen Short Sleeve Button Down - White",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Hartford\" Navy Short Sleeve Crewneck",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Colton\" Navy & White Abstract",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Forbes\" Solid Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Rosedale\" Deep Olive with Green Geo Squares",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Loveland\" Olive and Black Bengal Mini Stripe",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Hardy\" Brown with Light Brown Geo Squares",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Mid-Weight Ribbed Quarter Zip - Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Mid-Weight Ribbed Quarter Zip - Grey",
       "recentRestock": false,
       "hasPO": true
     },
@@ -2049,32 +2046,62 @@
       "hasPO": true
     },
     {
-      "name": "Performance Cotton Twill Shorts - Olive",
+      "name": "Athletic Fit Stretch Linen Blazer - Mid-Blue",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Performance Cotton Twill Shorts - Navy",
+      "name": "Athletic Fit Stretch Linen Blazer - Tan",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Performance Cotton Twill Shorts - Tan",
+      "name": "Athletic Fit Stretch Flat Front Linen Pants - Mid-Blue",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Suit Pants - Tan Herringbone",
+      "name": "Athletic Fit Stretch Flat Front Linen Pants - Tan",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Suit Pants - Navy with Tan Windowpane",
+      "name": "Athletic Fit Stretch Linen Blazer - Mid-Blue - Short",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Suit Pants - Graphite Plaid",
+      "name": "Athletic Fit Stretch Linen Blazer - Tan - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Navy & White Mini Stripe Seersucker",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Brown & White Seersucker",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Navy & White Mini Stripe Seersucker - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Brown & White Seersucker - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Pants - Navy & White Mini Stripe Seersucker",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Pants - Brown & White Seersucker",
       "recentRestock": false,
       "hasPO": true
     },
@@ -2109,172 +2136,32 @@
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Pants - Navy & White Mini Stripe Seersucker",
+      "name": "Athletic Fit Stretch Suit Pants - Tan Herringbone",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Pants - Brown & White Seersucker",
+      "name": "Athletic Fit Stretch Suit Pants - Navy with Tan Windowpane",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Blazer - Navy & White Mini Stripe Seersucker - Short",
+      "name": "Athletic Fit Stretch Suit Pants - Graphite Plaid",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Blazer - Brown & White Seersucker - Short",
+      "name": "Performance Cotton Twill Shorts - Olive",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Blazer - Navy & White Mini Stripe Seersucker",
+      "name": "Performance Cotton Twill Shorts - Navy",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Blazer - Brown & White Seersucker",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Linen Blazer - Mid-Blue - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Linen Blazer - Tan - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Flat Front Linen Pants - Mid-Blue",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Flat Front Linen Pants - Tan",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Linen Blazer - Mid-Blue",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Linen Blazer - Tan",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic fit Shorts - Grey & White Seersucker",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Shorts - Navy & White Seersucker",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Shorts - Black Seersucker",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Seersucker Polo - Dark Brown",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Seersucker Polo - Light Grey",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Emerson\" Navy with White Floral",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Pacific\" Mid-Blue with White Stripe",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Parkwood\" White with Taupe Geo",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Southgate'\"Light Blue Abstract Dash",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Westwood\" Sage Prism Print",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Bellevue\" White with Purple Geo Print",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Harvey\" Solid Navy",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Gino \"- Solid Dark Olive Green",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Mateo\" Deep Burgundy Abstract Micro",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Jackson\" White with Sky Blue Circles",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Cline\" White with Blue Abstract Dots",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Hurricane\" Navy with Light Blue Abstract Circles",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Eli\" Grey and White Abstract",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Seersucker Short Sleeve Button Down - Navy & Light Blue Pinstripe",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Seersucker Short Sleeve Button Down - Black & Brown Double Pinstripe",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Swim Trunks - Brown & Black",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Seersucker Polo - White",
+      "name": "Performance Cotton Twill Shorts - Tan",
       "recentRestock": false,
       "hasPO": true
     },
@@ -2309,12 +2196,122 @@
       "hasPO": true
     },
     {
+      "name": "Athletic fit Shorts - Grey & White Seersucker",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Shorts - Navy & White Seersucker",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Shorts - Black Seersucker",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Seersucker Polo - Dark Brown",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Seersucker Polo - Light Grey",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Southgate'\"Light Blue Abstract Dash",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Westwood\" Sage Prism Print",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Bellevue\" White with Purple Geo Print",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Emerson\" Navy with White Floral",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Pacific\" Mid-Blue with White Stripe",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Parkwood\" White with Taupe Geo",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Seersucker Short Sleeve Button Down - Navy & Light Blue Pinstripe",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Seersucker Short Sleeve Button Down - Black & Brown Double Pinstripe",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Hurricane\" Navy with Light Blue Abstract Circles",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Eli\" Grey and White Abstract",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Mateo\" Deep Burgundy Abstract Micro",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Jackson\" White with Sky Blue Circles",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Cline\" White with Blue Abstract Dots",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Harvey\" Solid Navy",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Gino \"- Solid Dark Olive Green",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "\"The Meadow\" Ivory Multi Floral Print Polo",
       "recentRestock": false,
       "hasPO": true
     },
     {
       "name": "\"The Langley\" Navy Micro Rectangle Polo",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Seersucker Polo - White",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Swim Trunks - Brown & Black",
       "recentRestock": false,
       "hasPO": true
     },
