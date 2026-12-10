@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-09T11:53:20.271Z",
-  "count": 446,
+  "lastUpdated": "2026-12-10T11:49:15.657Z",
+  "count": 444,
   "products": [
     {
       "name": "Athletic Fit Stretch Suit Pants - Black",
@@ -162,19 +162,19 @@
       "name": "\"The Baxter\" Blue Mini Line Patterned Windowpane",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-10"
+      "restock": "2026-11-12"
     },
     {
       "name": "\"The Brady\" Light Pink & Light Blue Mini check",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-10"
+      "restock": "2026-11-12"
     },
     {
       "name": "\"The Javier\" Pale Blue",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-10"
+      "restock": "2026-11-13"
     },
     {
       "name": "\"The Melrose\" Light Purple Weave",
@@ -204,13 +204,13 @@
       "name": "\"The Springer\" Solid White",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-10"
+      "restock": "2026-11-12"
     },
     {
       "name": "\"The Von\" Solid Black",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-10"
+      "restock": "2026-11-12"
     },
     {
       "name": "\"The Leonardo\" Solid White With Tortoise Shell Buttons",
@@ -600,7 +600,7 @@
       "name": "\"The Springer\" Limited Edition: White with Navy Accents",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-10"
+      "restock": "2026-11-12"
     },
     {
       "name": "Pocket Square - Pink",
@@ -729,48 +729,6 @@
       "restock": "2026-11-11"
     },
     {
-      "name": "Mid-Weight Ribbed Knit Crewneck Sweater - Cream",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-10"
-    },
-    {
-      "name": "Open Button Overcoat - Grey Herringbone",
-      "recentRestock": true,
-      "hasPO": false,
-      "restock": "2026-11-10"
-    },
-    {
-      "name": "Tuxedo Studs (Set of 5)",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-10"
-    },
-    {
-      "name": "Black Circle Cuff Links",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-10"
-    },
-    {
-      "name": "Black Square Cuff Links",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-10"
-    },
-    {
-      "name": "Navy & Light Blue Knot Cuff Links",
-      "recentRestock": true,
-      "hasPO": false,
-      "restock": "2026-11-10"
-    },
-    {
-      "name": "Open Button Overcoat - Brushed Brown & Taupe",
-      "recentRestock": true,
-      "hasPO": false,
-      "restock": "2026-11-10"
-    },
-    {
       "name": "Trimmer",
       "recentRestock": false,
       "hasPO": true
@@ -881,6 +839,11 @@
       "hasPO": true
     },
     {
+      "name": "Mid-Weight Ribbed Knit Crewneck Sweater - Cream",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "Athletic Fit Stretch Blazer - Black",
       "recentRestock": false,
       "hasPO": true
@@ -907,6 +870,21 @@
     },
     {
       "name": "Athletic Fit Stretch Tuxedo Jacket - Navy with Peak Lapel",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Tuxedo Studs (Set of 5)",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Black Circle Cuff Links",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Black Square Cuff Links",
       "recentRestock": false,
       "hasPO": true
     },
@@ -2221,36 +2199,6 @@
       "hasPO": true
     },
     {
-      "name": "\"The Southgate'\"Light Blue Abstract Dash",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Westwood\" Sage Prism Print",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Bellevue\" White with Purple Geo Print",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Emerson\" Navy with White Floral",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Pacific\" Mid-Blue with White Stripe",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Parkwood\" White with Taupe Geo",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Seersucker Short Sleeve Button Down - Navy & Light Blue Pinstripe",
       "recentRestock": false,
       "hasPO": true
@@ -2296,6 +2244,36 @@
       "hasPO": true
     },
     {
+      "name": "\"The Southgate'\"Light Blue Abstract Dash",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Westwood\" Sage Prism Print",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Bellevue\" White with Purple Geo Print",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Emerson\" Navy with White Floral",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Pacific\" Mid-Blue with White Stripe",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Parkwood\" White with Taupe Geo",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "\"The Meadow\" Ivory Multi Floral Print Polo",
       "recentRestock": false,
       "hasPO": true
@@ -2312,6 +2290,11 @@
     },
     {
       "name": "Swim Trunks - Brown & Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "#N/A",
       "recentRestock": false,
       "hasPO": true
     },
