@@ -1,12 +1,18 @@
 {
-  "lastUpdated": "2026-12-10T11:48:16.713Z",
-  "count": 1648,
+  "lastUpdated": "2026-12-11T11:48:32.842Z",
+  "count": 1652,
   "products": [
     {
       "parentName": "\"The Aaria\" Sport Shirt - Light Grey Bengal Stripe",
       "category": "Sport Shirt",
       "poRef": "",
       "sizes": "3XL, Large, Medium, Small, XL, XS, XXL"
+    },
+    {
+      "parentName": "\"The Alden\" Deep Green Micro Medallion",
+      "category": "SSBD",
+      "poRef": "",
+      "sizes": "Small, Medium, Large, XL, XXL, 3XL"
     },
     {
       "parentName": "\"The Amber\" Grey & Light Green Mid Check",
@@ -505,6 +511,12 @@
       "category": "Polos",
       "poRef": "",
       "sizes": "3XL, Large, Medium, Small, XL, XXL"
+    },
+    {
+      "parentName": "\"The Corbin\" Lilac Abstract Print",
+      "category": "SSBD",
+      "poRef": "",
+      "sizes": "Small, Medium, Large, XL, XXL, 3XL"
     },
     {
       "parentName": "\"The Cove\" Light Stone Pinstripe",
@@ -2313,6 +2325,12 @@
       "sizes": "38, 40, 42, 44, 46, 48"
     },
     {
+      "parentName": "\"The Westin\" Navy Diamond Geo",
+      "category": "SSBD",
+      "poRef": "",
+      "sizes": "Small, Medium, Large, XL, XXL, 3XL"
+    },
+    {
       "parentName": "\"The Westport\" Black Short Sleeve Crewneck",
       "category": "SS Crewnecks",
       "poRef": "",
@@ -2321,6 +2339,12 @@
     {
       "parentName": "\"The Westwood\" Sage Prism Print",
       "category": "Polos",
+      "poRef": "",
+      "sizes": "Small, Medium, Large, XL, XXL, 3XL"
+    },
+    {
+      "parentName": "\"The Wilder\" Black Floral Print",
+      "category": "SSBD",
       "poRef": "",
       "sizes": "Small, Medium, Large, XL, XXL, 3XL"
     },
