@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-13T11:47:33.321Z",
-  "count": 1652,
+  "lastUpdated": "2026-12-14T11:47:53.938Z",
+  "count": 1654,
   "products": [
     {
       "parentName": "\"The Aaria\" Sport Shirt - Light Grey Bengal Stripe",
@@ -5113,6 +5113,18 @@
       "category": "Accessory",
       "poRef": "",
       "sizes": "One Size"
+    },
+    {
+      "parentName": "Collared Linen Bomber Jacket - Mid-Blue",
+      "category": "Jackets",
+      "poRef": "",
+      "sizes": "Small, Medium, Large, XL, XXL, 3XL"
+    },
+    {
+      "parentName": "Collared Linen Bomber Jacket - Tan",
+      "category": "Jackets",
+      "poRef": "",
+      "sizes": "Small, Medium, Large, XL, XXL, 3XL"
     },
     {
       "parentName": "Collared Sweater Bomber - Black and Charcoal",
