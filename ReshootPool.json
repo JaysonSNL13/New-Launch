@@ -1,7 +1,91 @@
 {
-  "lastUpdated": "2026-12-13T11:47:55.555Z",
-  "count": 430,
+  "lastUpdated": "2026-12-14T11:48:04.429Z",
+  "count": 440,
   "products": [
+    {
+      "name": "\"The Topper'' Navy Bengal Stripe",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-11"
+    },
+    {
+      "name": "\"The Cannes'' Light Blue Mosaic Micro Print",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-11"
+    },
+    {
+      "name": "\"The Lionel'' Light Grey Mini Diamond Jacquard",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-11"
+    },
+    {
+      "name": "\"The Holmes'' Light Blue and Grey Windowpane",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-11"
+    },
+    {
+      "name": "\"The Richie'' Purple Mini Houndstooth",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-11"
+    },
+    {
+      "name": "\"The Fairway'' Abstract Grey and White Houndstooth",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-11"
+    },
+    {
+      "name": "\"The Skyline'' Carolina Blue Pinstripe",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-11"
+    },
+    {
+      "name": "\"The Cleveland'' White with Navy and Light Blue Mini Plaid",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-11"
+    },
+    {
+      "name": "\"The Legacy'' Dark Brown with White Dots",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-11"
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Pants - Heathered Blue",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-23"
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Pants - Blue Plaid",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-23"
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Pants - Heathered Grey",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-23"
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Pants - Heathered Light Blue",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-23"
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Pants - Heathered Maroon",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-23"
+    },
     {
       "name": "Athletic Fit Stretch Tech Pant - Black",
       "recentRestock": true,
@@ -255,24 +339,6 @@
       "restock": "2026-11-23"
     },
     {
-      "name": "Athletic Fit Stretch Suit Pants - Heathered Blue",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-23"
-    },
-    {
-      "name": "Athletic Fit Stretch Suit Pants - Heathered Grey",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-23"
-    },
-    {
-      "name": "Athletic Fit Stretch Suit Pants - Heathered Light Blue",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-23"
-    },
-    {
       "name": "Athletic Fit Stretch Suit Pants - Heathered Navy",
       "recentRestock": true,
       "hasPO": true,
@@ -429,19 +495,7 @@
       "restock": "2026-11-23"
     },
     {
-      "name": "Athletic Fit Stretch Suit Pants - Blue Plaid",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-23"
-    },
-    {
       "name": "Athletic Fit Suit Pants - Lightweight Heathered Light Grey",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-23"
-    },
-    {
-      "name": "Athletic Fit Stretch Suit Pants - Heathered Maroon",
       "recentRestock": true,
       "hasPO": true,
       "restock": "2026-11-23"
@@ -2017,7 +2071,12 @@
       "hasPO": true
     },
     {
-      "name": "#N/A",
+      "name": "Collared Linen Bomber Jacket - Tan",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Collared Linen Bomber Jacket - Mid-Blue",
       "recentRestock": false,
       "hasPO": true
     },
