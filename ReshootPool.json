@@ -1,7 +1,55 @@
 {
-  "lastUpdated": "2026-12-14T11:48:04.429Z",
+  "lastUpdated": "2026-12-15T11:47:41.755Z",
   "count": 440,
   "products": [
+    {
+      "name": "\"The Howard\" Solid Navy - Classic Fit",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-24"
+    },
+    {
+      "name": "\"The Springer\" Solid White - Classic Fit",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-24"
+    },
+    {
+      "name": "\"The Springer\" Limited Edition: White with Navy Accents - Classic Fit",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-08"
+    },
+    {
+      "name": "The Solid White Tuxedo Shirt - Classic Fit",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-24"
+    },
+    {
+      "name": "\"The Winchester'' Pink Weave - Classic Fit",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-10"
+    },
+    {
+      "name": "\"The Brady'' Light Pink & Light Blue Mini Check - Classic Fit",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-24"
+    },
+    {
+      "name": "\"The Javier\" Pale Blue - Classic Fit",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-24"
+    },
+    {
+      "name": "\"The Peter'' Light Blue Weave - Classic Fit",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-24"
+    },
     {
       "name": "\"The Topper'' Navy Bengal Stripe",
       "recentRestock": true,
@@ -147,30 +195,6 @@
       "restock": "2026-11-27"
     },
     {
-      "name": "\"The Winchester'' Pink Weave - Classic Fit",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-12-10"
-    },
-    {
-      "name": "\"The Peter'' Light Blue Weave - Classic Fit",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-24"
-    },
-    {
-      "name": "\"The Javier\" Pale Blue - Classic Fit",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-24"
-    },
-    {
-      "name": "\"The Springer\" Solid White - Classic Fit",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-24"
-    },
-    {
       "name": "\"The Briggs'' Solid White with Light Blue Accents - Classic Fit",
       "recentRestock": true,
       "hasPO": true,
@@ -213,18 +237,6 @@
       "restock": "2026-11-24"
     },
     {
-      "name": "\"The Brady'' Light Pink & Light Blue Mini Check - Classic Fit",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-24"
-    },
-    {
-      "name": "\"The Howard\" Solid Navy - Classic Fit",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-24"
-    },
-    {
       "name": "\"The Melrose'' Light Purple - Classic Fit",
       "recentRestock": true,
       "hasPO": true,
@@ -235,18 +247,6 @@
       "recentRestock": true,
       "hasPO": true,
       "restock": "2026-11-24"
-    },
-    {
-      "name": "The Solid White Tuxedo Shirt - Classic Fit",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-24"
-    },
-    {
-      "name": "\"The Springer\" Limited Edition: White with Navy Accents - Classic Fit",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-12-08"
     },
     {
       "name": "\"The Brady\" Light Pink & Light Blue Mini check",
@@ -631,21 +631,6 @@
       "hasPO": true
     },
     {
-      "name": "Mid-Weight Ribbed Knit Crewneck Sweater - Cream",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic fit Stretch Jeans - Black",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Jeans - Mid-Blue",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Tuxedo Studs (Set of 5)",
       "recentRestock": false,
       "hasPO": true
@@ -801,6 +786,21 @@
       "hasPO": true
     },
     {
+      "name": "Athletic fit Stretch Jeans - Navy",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic fit Stretch Jeans - Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Jeans - Mid-Blue",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "Athletic Fit Stretch Wool Blazer - Dark Forest Green",
       "recentRestock": false,
       "hasPO": true
@@ -846,6 +846,11 @@
       "hasPO": true
     },
     {
+      "name": "Mid-Weight Ribbed Knit Crewneck Sweater - Cream",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "Athletic Fit Stretch Tech Pant - Charcoal",
       "recentRestock": false,
       "hasPO": true
@@ -857,11 +862,6 @@
     },
     {
       "name": "Casual Stretch Belt - Brown",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic fit Stretch Jeans - Navy",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1671,7 +1671,7 @@
       "hasPO": true
     },
     {
-      "name": "\"The Shelbourne\" Light Blue Mini Gingham",
+      "name": "\"The Shelbourne\" Slate Blue Mini Gingham",
       "recentRestock": false,
       "hasPO": true
     },
@@ -2231,11 +2231,6 @@
       "hasPO": true
     },
     {
-      "name": "Swim Trunks - Brown & Black",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "\"The Corbin\" Lilac Abstract Print",
       "recentRestock": false,
       "hasPO": true
@@ -2252,6 +2247,11 @@
     },
     {
       "name": "\"The Westin\" Navy Diamond Geo",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Swim Trunks - Brown & Black",
       "recentRestock": false,
       "hasPO": true
     },
