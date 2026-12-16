@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-15T11:47:41.755Z",
-  "count": 440,
+  "lastUpdated": "2026-12-16T11:47:54.612Z",
+  "count": 452,
   "products": [
     {
       "name": "\"The Howard\" Solid Navy - Classic Fit",
@@ -611,26 +611,6 @@
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Blazer - Heathered Grey - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Lightweight Heathered Light Grey - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Navy - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Tuxedo Jacket - Navy with Peak Lapel",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Tuxedo Studs (Set of 5)",
       "recentRestock": false,
       "hasPO": true
@@ -742,46 +722,6 @@
     },
     {
       "name": "\"The Herbert\" Solid Pink - Classic fit",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Black Woven Silk Tie",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Navy Woven Silk Tie",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Red Woven Silk Tie",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Purple with Silver Dots Woven Silk Tie",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Silk Pre-Tied Bow Tie - Black",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Silk Tie - Dark Brown",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Silk Tie - Solid Dark Purple",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Silk Tie - Solid Dark Plum",
       "recentRestock": false,
       "hasPO": true
     },
@@ -981,6 +921,16 @@
       "hasPO": true
     },
     {
+      "name": "Athletic Fit Stretch Blazer - Navy - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Heathered Grey - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "Athletic Fit Stretch Blazer - Heathered Light Blue - Short",
       "recentRestock": false,
       "hasPO": true
@@ -1017,6 +967,16 @@
     },
     {
       "name": "Athletic Fit Stretch Blazer - Heathered Maroon - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Lightweight Heathered Light Grey - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Tuxedo Jacket - Navy with Peak Lapel",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1246,7 +1206,22 @@
       "hasPO": true
     },
     {
+      "name": "Silk Pre-Tied Bow Tie - Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "Maroon Woven Silk Tie",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Black Woven Silk Tie",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Purple with Silver Dots Woven Silk Tie",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1256,12 +1231,37 @@
       "hasPO": true
     },
     {
+      "name": "Silk Tie - Dark Brown",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "Silk Tie - Hunter Green",
       "recentRestock": false,
       "hasPO": true
     },
     {
+      "name": "Silk Tie - Solid Dark Plum",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Navy Woven Silk Tie",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "Black Silk Bowtie",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Red Woven Silk Tie",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Silk Tie - Solid Dark Purple",
       "recentRestock": false,
       "hasPO": true
     },
@@ -2186,6 +2186,51 @@
       "hasPO": true
     },
     {
+      "name": "\"The Arlo\" Lavender Double Check",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Stafford\" Solid White Weave",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Scottie\" Grey & White Windowpane",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Wyndham\" Royal Blue & White Square",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Johnny\" Mini Grey Dot Print",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Rover\" Blue Mini Windowpane",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Bryson\" Dark Grey and Black Gingham",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "The Marcus'' Brown, White & Light Blue Windowpane",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Fairmont'' White with Lavender Mid-Stripe",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "\"The Southgate'\"Light Blue Abstract Dash",
       "recentRestock": false,
       "hasPO": true
@@ -2251,7 +2296,22 @@
       "hasPO": true
     },
     {
+      "name": "#N/A",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "Swim Trunks - Brown & Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Quarter Zip - Solid Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Quarter Zip - Solid Navy",
       "recentRestock": false,
       "hasPO": true
     },
