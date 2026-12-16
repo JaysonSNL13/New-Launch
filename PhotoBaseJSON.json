@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T11:47:16.794Z",
+  "lastUpdated": "2026-12-16T11:47:43.750Z",
   "generatedBy": "buildPhotoBaseJSON (Apps Script) — pre-enrichment base",
   "counts": {
     "total": 198
@@ -1126,7 +1126,7 @@
         "SL-BLAZER-BRUSHEDWALNUT-48"
       ],
       "bulkExf": "2026-09-28",
-      "bulkEtaDate": "2026-12-22",
+      "bulkEtaDate": "2026-12-23",
       "bulkEta": "End of December",
       "shipment": "Sea",
       "received": false,
@@ -1155,7 +1155,7 @@
         "SL-BLAZER-DKFORESTGREEN-48"
       ],
       "bulkExf": "2026-09-28",
-      "bulkEtaDate": "2026-12-22",
+      "bulkEtaDate": "2026-12-23",
       "bulkEta": "End of December",
       "shipment": "Sea",
       "received": false,
@@ -1184,7 +1184,7 @@
         "SL-BLAZER-GREYCHALKSTR-48"
       ],
       "bulkExf": "2026-09-28",
-      "bulkEtaDate": "2026-12-22",
+      "bulkEtaDate": "2026-12-23",
       "bulkEta": "End of December",
       "shipment": "Sea",
       "received": false,
@@ -1215,7 +1215,7 @@
         "SL-PANT-BRUSHEDWALNUT-40"
       ],
       "bulkExf": "2026-09-28",
-      "bulkEtaDate": "2026-12-22",
+      "bulkEtaDate": "2026-12-23",
       "bulkEta": "End of December",
       "shipment": "Sea",
       "received": false,
@@ -1246,7 +1246,7 @@
         "SL-PANT-DKFORESTGREEN-40"
       ],
       "bulkExf": "2026-09-28",
-      "bulkEtaDate": "2026-12-22",
+      "bulkEtaDate": "2026-12-23",
       "bulkEta": "End of December",
       "shipment": "Sea",
       "received": false,
@@ -1277,7 +1277,7 @@
         "SL-PANT-GREYCHALKSTR-40"
       ],
       "bulkExf": "2026-09-28",
-      "bulkEtaDate": "2026-12-22",
+      "bulkEtaDate": "2026-12-23",
       "bulkEta": "End of December",
       "shipment": "Sea",
       "received": false,
@@ -1304,7 +1304,7 @@
         "SL-BLAZER-BRUSHEDWALNUT-46SHORT"
       ],
       "bulkExf": "2026-09-28",
-      "bulkEtaDate": "2026-12-22",
+      "bulkEtaDate": "2026-12-23",
       "bulkEta": "End of December",
       "shipment": "Sea",
       "received": false,
@@ -1331,7 +1331,7 @@
         "SL-BLAZER-DKFORESTGREEN-46SHORT"
       ],
       "bulkExf": "2026-09-28",
-      "bulkEtaDate": "2026-12-22",
+      "bulkEtaDate": "2026-12-23",
       "bulkEta": "End of December",
       "shipment": "Sea",
       "received": false,
@@ -1358,7 +1358,7 @@
         "SL-BLAZER-GREYCHALKSTR-46SHORT"
       ],
       "bulkExf": "2026-09-28",
-      "bulkEtaDate": "2026-12-22",
+      "bulkEtaDate": "2026-12-23",
       "bulkEta": "End of December",
       "shipment": "Sea",
       "received": false,
