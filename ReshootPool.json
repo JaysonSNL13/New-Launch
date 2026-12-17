@@ -1,7 +1,241 @@
 {
-  "lastUpdated": "2026-12-17T11:49:25.031Z",
-  "count": 436,
+  "lastUpdated": "2026-12-17T12:04:54.702Z",
+  "count": 460,
   "products": [
+    {
+      "name": "Athletic Fit Stretch Suit Pants - Black",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-23"
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Pants - Heathered Navy",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-23"
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Pants - Navy",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-23"
+    },
+    {
+      "name": "Athletic Fit Suit Pants - Lightweight Heathered Light Grey",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-23"
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Pants - Lightweight Heathered Bamboo",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-23"
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Black",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Heathered Grey",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-03"
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Heathered Light Blue",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-03"
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Heathered Navy",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Navy",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-25"
+    },
+    {
+      "name": "Tuxedo Studs (Set of 5)",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "Black Circle Cuff Links",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "Black Square Cuff Links",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "Black Knot Cuff Links",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "Mother of Pearl Cuff Links",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "Pocket Square - Black",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "Pocket Square - Blue Gingham",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "Pocket Square - Business Blue",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "Pocket Square - Light Blue Pinstripe",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "Pocket Square - Olive",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "Pocket Square - White With Dark Olive Edge Stitch",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "Pocket Square - White With Maroon Edge Stitch",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "Pocket Square - Pale Blue",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "Pocket Square - White With Dark Grey Edge Stitch",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "Pocket Square - White With Ivory Edge Stitch",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "Pocket Square - Maroon",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-11-30"
+    },
+    {
+      "name": "Pocket Square - Navy",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-11-30"
+    },
+    {
+      "name": "Pocket Square - Pink",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "Pocket Square - White",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "Pocket Square - White With Blue Edge Stitch",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "Pocket Square - White with Light Blue Edge Stitch",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "Pocket Square - White With Pink Edge Stitch",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "Pocket Square - White With Black Edge Stitch",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "Pocket Square - White With Dark Brown Edge Stitch",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "\"The Springer\" Limited Edition: White with Navy Accents - Classic Fit",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-08"
+    },
+    {
+      "name": "\"The Herbert\" Solid Pink - Classic fit",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-16"
+    },
+    {
+      "name": "\"The Von\" Solid Black - Classic Fit",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-08"
+    },
+    {
+      "name": "The Solid White Tuxedo Shirt - Classic Fit",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-11-24"
+    },
+    {
+      "name": "\"The Jameson\" Mini Navy Dot - Classic Fit",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-08"
+    },
     {
       "name": "Athletic Fit Stretch Blazer - Blue Plaid",
       "recentRestock": true,
@@ -112,18 +346,6 @@
     },
     {
       "name": "\"The Springer\" Solid White - Classic Fit",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-24"
-    },
-    {
-      "name": "\"The Springer\" Limited Edition: White with Navy Accents - Classic Fit",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-12-08"
-    },
-    {
-      "name": "The Solid White Tuxedo Shirt - Classic Fit",
       "recentRestock": true,
       "hasPO": true,
       "restock": "2026-11-24"
@@ -303,12 +525,6 @@
       "restock": "2026-11-24"
     },
     {
-      "name": "\"The Jameson\" Mini Navy Dot - Classic Fit",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-12-08"
-    },
-    {
       "name": "\"The Kelce'' Solid Dark Olive Green - Classic Fit",
       "recentRestock": true,
       "hasPO": true,
@@ -319,12 +535,6 @@
       "recentRestock": true,
       "hasPO": true,
       "restock": "2026-12-10"
-    },
-    {
-      "name": "\"The Von\" Solid Black - Classic Fit",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-12-08"
     },
     {
       "name": "\"The Baxter'' Blue Mini Line Patterned Windowpane - Classic Fit",
@@ -435,24 +645,6 @@
       "restock": "2026-12-08"
     },
     {
-      "name": "Athletic Fit Stretch Suit Pants - Black",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-23"
-    },
-    {
-      "name": "Athletic Fit Stretch Suit Pants - Heathered Navy",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-23"
-    },
-    {
-      "name": "Athletic Fit Stretch Suit Pants - Navy",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-23"
-    },
-    {
       "name": "Athletic Fit Stretch Flat Front Waistband Tuxedo Pants - Black",
       "recentRestock": true,
       "hasPO": true,
@@ -460,18 +652,6 @@
     },
     {
       "name": "Athletic Fit Stretch Blazer - Heathered Blue",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-12-03"
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Heathered Grey",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-12-03"
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Heathered Light Blue",
       "recentRestock": true,
       "hasPO": true,
       "restock": "2026-12-03"
@@ -519,24 +699,6 @@
       "restock": "2026-11-30"
     },
     {
-      "name": "Pocket Square - Maroon",
-      "recentRestock": true,
-      "hasPO": false,
-      "restock": "2026-11-30"
-    },
-    {
-      "name": "Pocket Square - Navy",
-      "recentRestock": true,
-      "hasPO": false,
-      "restock": "2026-11-30"
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Navy",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-25"
-    },
-    {
       "name": "\"The Morrison\" Blue & White Mini Pattern",
       "recentRestock": true,
       "hasPO": true,
@@ -570,18 +732,6 @@
       "name": "Branded No-Show Socks - Black",
       "recentRestock": true,
       "hasPO": false,
-      "restock": "2026-11-23"
-    },
-    {
-      "name": "Athletic Fit Suit Pants - Lightweight Heathered Light Grey",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-23"
-    },
-    {
-      "name": "Athletic Fit Stretch Suit Pants - Lightweight Heathered Bamboo",
-      "recentRestock": true,
-      "hasPO": true,
       "restock": "2026-11-23"
     },
     {
@@ -864,16 +1014,6 @@
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Blazer - Black",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Heathered Navy",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Athletic Fit Stretch Blazer - Lightweight Heathered Bamboo",
       "recentRestock": false,
       "hasPO": true
@@ -1099,11 +1239,6 @@
       "hasPO": true
     },
     {
-      "name": "\"The Herbert\" Solid Pink - Classic fit",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "\"The Bellamy\" Business Blue - Classic Fit",
       "recentRestock": false,
       "hasPO": true
@@ -1275,21 +1410,6 @@
     },
     {
       "name": "Athletic Fit Stretch Tuxedo Jacket - Black with Shawl Lapel",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Tuxedo Studs (Set of 5)",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Black Knot Cuff Links",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Black Circle Cuff Links",
       "recentRestock": false,
       "hasPO": true
     },
@@ -2254,7 +2374,7 @@
       "hasPO": true
     },
     {
-      "name": "#N/A",
+      "name": "Athletic Fit Stretch Blazer - Sage Green Pinstripe",
       "recentRestock": false,
       "hasPO": true
     },
@@ -2264,12 +2384,37 @@
       "hasPO": true
     },
     {
+      "name": "Athletic Fit Stretch Blazer - Pale Blue with White Windowpane",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Sage Green Pinstripe - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "Athletic Fit Stretch Blazer - Heathered Stone - Short",
       "recentRestock": false,
       "hasPO": true
     },
     {
+      "name": "Athletic Fit Stretch Blazer - Pale Blue with White Windowpane - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Pants - Sage Green Pinstripe",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "Athletic Fit Stretch Pants - Heathered Stone",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Pants - Pale Blue with White Windowpane",
       "recentRestock": false,
       "hasPO": true
     },
