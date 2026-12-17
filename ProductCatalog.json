@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-17T11:49:18.893Z",
-  "count": 1654,
+  "lastUpdated": "2026-12-17T12:04:48.171Z",
+  "count": 1660,
   "products": [
     {
       "parentName": "\"The Aaria\" Sport Shirt - Light Grey Bengal Stripe",
@@ -3459,6 +3459,18 @@
       "sizes": "38S, 40S, 42S, 44S, 46S"
     },
     {
+      "parentName": "Athletic Fit Stretch Blazer - Pale Blue with White Windowpane",
+      "category": "Blazers",
+      "poRef": "",
+      "sizes": "36, 38, 40, 42, 44, 46, 48"
+    },
+    {
+      "parentName": "Athletic Fit Stretch Blazer - Pale Blue with White Windowpane - Short",
+      "category": "Short Blazers",
+      "poRef": "",
+      "sizes": "38S, 40S, 42S, 44S, 46S"
+    },
+    {
       "parentName": "Athletic Fit Stretch Blazer - Plum Seersucker",
       "category": "Casual Blazers",
       "poRef": "",
@@ -3472,6 +3484,18 @@
     },
     {
       "parentName": "Athletic Fit Stretch Blazer - Rustic Brown - Short",
+      "category": "Short Blazers",
+      "poRef": "",
+      "sizes": "38S, 40S, 42S, 44S, 46S"
+    },
+    {
+      "parentName": "Athletic Fit Stretch Blazer - Sage Green Pinstripe",
+      "category": "Blazers",
+      "poRef": "",
+      "sizes": "36, 38, 40, 42, 44, 46, 48"
+    },
+    {
+      "parentName": "Athletic Fit Stretch Blazer - Sage Green Pinstripe - Short",
       "category": "Short Blazers",
       "poRef": "",
       "sizes": "38S, 40S, 42S, 44S, 46S"
@@ -4161,10 +4185,22 @@
       "sizes": "29, 30, 31, 32, 33, 34, 36, 38, 40"
     },
     {
+      "parentName": "Athletic Fit Stretch Suit Pants - Pale Blue with White Windowpane",
+      "category": "Dress Pants",
+      "poRef": "",
+      "sizes": "29, 30, 31, 32, 33, 34, 36, 38, 40"
+    },
+    {
       "parentName": "Athletic Fit Stretch Suit Pants - Rustic Brown",
       "category": "Dress Pants",
       "poRef": "",
       "sizes": "28, 29, 30, 31, 32, 33, 34, 36, 38, 40, 42"
+    },
+    {
+      "parentName": "Athletic Fit Stretch Suit Pants - Sage Green Pinstripe",
+      "category": "Dress Pants",
+      "poRef": "",
+      "sizes": "29, 30, 31, 32, 33, 34, 36, 38, 40"
     },
     {
       "parentName": "Athletic Fit Stretch Suit Pants - Shadow Grey Plaid",
