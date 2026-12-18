@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-18T09:43:48.047Z",
-  "count": 460,
+  "lastUpdated": "2026-12-18T11:46:42.753Z",
+  "count": 464,
   "products": [
     {
       "name": "Athletic fit Stretch Jeans - Navy",
@@ -11,55 +11,55 @@
     {
       "name": "Athletic Fit Stretch Wool Blazer - Dark Forest Green",
       "recentRestock": true,
-      "hasPO": true,
+      "hasPO": false,
       "restock": "2026-12-17"
     },
     {
       "name": "Athletic Fit Stretch Wool Blazer - Grey with White Chalk Stripe",
       "recentRestock": true,
-      "hasPO": true,
+      "hasPO": false,
       "restock": "2026-12-17"
     },
     {
       "name": "Athletic Fit Stretch Wool Blazer - Brushed Walnut",
       "recentRestock": true,
-      "hasPO": true,
+      "hasPO": false,
       "restock": "2026-12-17"
     },
     {
       "name": "Athletic Fit Stretch Wool Blazer - Dark Forest Green - Short",
       "recentRestock": true,
-      "hasPO": true,
+      "hasPO": false,
       "restock": "2026-12-17"
     },
     {
       "name": "Athletic Fit Stretch Wool Blazer - Grey with White Chalk Stripe - Short",
       "recentRestock": true,
-      "hasPO": true,
+      "hasPO": false,
       "restock": "2026-12-17"
     },
     {
       "name": "Athletic Fit Stretch Wool Blazer - Brushed Walnut - Short",
       "recentRestock": true,
-      "hasPO": true,
+      "hasPO": false,
       "restock": "2026-12-17"
     },
     {
       "name": "Athletic Fit Stretch Suit Wool Pants - Dark Forest Green",
       "recentRestock": true,
-      "hasPO": true,
+      "hasPO": false,
       "restock": "2026-12-17"
     },
     {
       "name": "Athletic Fit Stretch Suit Wool Pants - Grey with White Chalk Stripe",
       "recentRestock": true,
-      "hasPO": true,
+      "hasPO": false,
       "restock": "2026-12-17"
     },
     {
       "name": "Athletic Fit Stretch Suit Wool Pants - Brushed Walnut",
       "recentRestock": true,
-      "hasPO": true,
+      "hasPO": false,
       "restock": "2026-12-17"
     },
     {
@@ -2209,6 +2209,16 @@
       "hasPO": true
     },
     {
+      "name": "Quarter Zip - Solid Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Quarter Zip - Solid Navy",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "Seersucker Short Sleeve Button Down - Navy & Light Blue Pinstripe",
       "recentRestock": false,
       "hasPO": true
@@ -2344,6 +2354,36 @@
       "hasPO": true
     },
     {
+      "name": "Athletic Fit Stretch Blazer - Heathered Stone",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Pale Blue with White Windowpane",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Heathered Stone - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Pale Blue with White Windowpane - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Pants - Heathered Stone",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Pants - Pale Blue with White Windowpane",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "\"The Meadow\" Ivory Multi Floral Print Polo",
       "recentRestock": false,
       "hasPO": true
@@ -2379,7 +2419,27 @@
       "hasPO": true
     },
     {
+      "name": "Chino Jogger - Navy",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Chino Jogger - Light Grey",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "Swim Trunks - Brown & Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Swim Trunks - White and Grey",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Swim Trunks - Dark Olive with Black Side Stripe",
       "recentRestock": false,
       "hasPO": true
     },
@@ -2389,52 +2449,12 @@
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Blazer - Heathered Stone",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Pale Blue with White Windowpane",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Athletic Fit Stretch Blazer - Sage Green Pinstripe - Short",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Blazer - Heathered Stone - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Pale Blue with White Windowpane - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Athletic Fit Stretch Suit Pants - Sage Green Pinstripe",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Pants - Heathered Stone",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Suit Pants - Pale Blue with White Windowpane",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Quarter Zip - Solid Black",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Quarter Zip - Solid Navy",
       "recentRestock": false,
       "hasPO": true
     },
