@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-17T12:04:48.171Z",
-  "count": 1660,
+  "lastUpdated": "2026-12-18T09:43:39.173Z",
+  "count": 1664,
   "products": [
     {
       "parentName": "\"The Aaria\" Sport Shirt - Light Grey Bengal Stripe",
@@ -5127,6 +5127,18 @@
       "sizes": "30, 31, 32, 33, 34, 36, 38"
     },
     {
+      "parentName": "Chino Jogger - Light Grey",
+      "category": "Casual Pants",
+      "poRef": "",
+      "sizes": "30, 31, 32, 33, 34, 36, 38"
+    },
+    {
+      "parentName": "Chino Jogger - Navy",
+      "category": "Casual Pants",
+      "poRef": "",
+      "sizes": "30, 31, 32, 33, 34, 36, 38"
+    },
+    {
       "parentName": "Classic Tuxedo Shoe - Black",
       "category": "Shoes",
       "poRef": "",
@@ -7557,10 +7569,22 @@
       "sizes": "3XL, Large, Medium, Small, XL, XXL"
     },
     {
+      "parentName": "Swim Trunks - Dark Olive with Black Side Stripe",
+      "category": "Short",
+      "poRef": "",
+      "sizes": "Large, Medium, Small, XL, XXL"
+    },
+    {
       "parentName": "Swim Trunks - Navy",
       "category": "Short",
       "poRef": "",
       "sizes": "3XL, Large, Medium, Small, XL, XXL"
+    },
+    {
+      "parentName": "Swim Trunks - White and Grey",
+      "category": "Short",
+      "poRef": "",
+      "sizes": "Large, Medium, Small, XL, XXL"
     },
     {
       "parentName": "Tan Double-Breasted Peacoat",
