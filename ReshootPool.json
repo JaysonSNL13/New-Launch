@@ -1,7 +1,67 @@
 {
-  "lastUpdated": "2026-12-17T12:04:54.702Z",
+  "lastUpdated": "2026-12-18T09:43:48.047Z",
   "count": 460,
   "products": [
+    {
+      "name": "Athletic fit Stretch Jeans - Navy",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-17"
+    },
+    {
+      "name": "Athletic Fit Stretch Wool Blazer - Dark Forest Green",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-17"
+    },
+    {
+      "name": "Athletic Fit Stretch Wool Blazer - Grey with White Chalk Stripe",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-17"
+    },
+    {
+      "name": "Athletic Fit Stretch Wool Blazer - Brushed Walnut",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-17"
+    },
+    {
+      "name": "Athletic Fit Stretch Wool Blazer - Dark Forest Green - Short",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-17"
+    },
+    {
+      "name": "Athletic Fit Stretch Wool Blazer - Grey with White Chalk Stripe - Short",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-17"
+    },
+    {
+      "name": "Athletic Fit Stretch Wool Blazer - Brushed Walnut - Short",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-17"
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Wool Pants - Dark Forest Green",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-17"
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Wool Pants - Grey with White Chalk Stripe",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-17"
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Wool Pants - Brushed Walnut",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-17"
+    },
     {
       "name": "Athletic Fit Stretch Suit Pants - Black",
       "recentRestock": true,
@@ -648,7 +708,7 @@
       "name": "Athletic Fit Stretch Flat Front Waistband Tuxedo Pants - Black",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-18"
+      "restock": "2026-11-23"
     },
     {
       "name": "Athletic Fit Stretch Blazer - Heathered Blue",
@@ -824,62 +884,12 @@
       "hasPO": true
     },
     {
-      "name": "Athletic fit Stretch Jeans - Navy",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Athletic fit Stretch Jeans - Black",
       "recentRestock": false,
       "hasPO": true
     },
     {
       "name": "Athletic Fit Stretch Jeans - Mid-Blue",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Wool Blazer - Dark Forest Green",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Wool Blazer - Grey with White Chalk Stripe",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Wool Blazer - Brushed Walnut",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Wool Blazer - Dark Forest Green - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Wool Blazer - Grey with White Chalk Stripe - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Wool Blazer - Brushed Walnut - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Suit Wool Pants - Dark Forest Green",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Suit Wool Pants - Grey with White Chalk Stripe",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Suit Wool Pants - Brushed Walnut",
       "recentRestock": false,
       "hasPO": true
     },
