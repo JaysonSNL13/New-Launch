@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-18T11:46:42.753Z",
-  "count": 464,
+  "lastUpdated": "2026-12-19T12:02:15.899Z",
+  "count": 454,
   "products": [
     {
       "name": "Athletic fit Stretch Jeans - Navy",
@@ -831,54 +831,6 @@
       "restock": "2026-11-20"
     },
     {
-      "name": "Athletic Fit Stretch Suit Pants - Heathered Olive",
-      "recentRestock": true,
-      "hasPO": false,
-      "restock": "2026-11-19"
-    },
-    {
-      "name": "Athletic Fit Stretch Suit Wool Pants - Navy and Black Microcheck",
-      "recentRestock": true,
-      "hasPO": false,
-      "restock": "2026-11-19"
-    },
-    {
-      "name": "Athletic Fit Stretch Suit Wool Pants - Grey Plaid",
-      "recentRestock": true,
-      "hasPO": false,
-      "restock": "2026-11-19"
-    },
-    {
-      "name": "Athletic Fit Stretch Wool Blazer - Navy and Black Microcheck - Short",
-      "recentRestock": true,
-      "hasPO": false,
-      "restock": "2026-11-19"
-    },
-    {
-      "name": "Athletic Fit Stretch Wool Blazer - Grey Plaid - Short",
-      "recentRestock": true,
-      "hasPO": false,
-      "restock": "2026-11-19"
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Heathered Olive",
-      "recentRestock": true,
-      "hasPO": false,
-      "restock": "2026-11-19"
-    },
-    {
-      "name": "Athletic Fit Stretch Wool Blazer - Navy and Black Microcheck",
-      "recentRestock": true,
-      "hasPO": false,
-      "restock": "2026-11-19"
-    },
-    {
-      "name": "Athletic Fit Stretch Wool Blazer - Grey Plaid",
-      "recentRestock": true,
-      "hasPO": false,
-      "restock": "2026-11-19"
-    },
-    {
       "name": "Trimmer",
       "recentRestock": false,
       "hasPO": true
@@ -890,11 +842,6 @@
     },
     {
       "name": "Athletic Fit Stretch Jeans - Mid-Blue",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Mid-Weight Ribbed Knit Crewneck Sweater - Cream",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1029,11 +976,6 @@
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Blazer - Heathered Light Blue - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Athletic fit Stretch Suit Vest - Heathered Grey",
       "recentRestock": false,
       "hasPO": true
@@ -1065,6 +1007,26 @@
     },
     {
       "name": "Athletic Fit Stretch Blazer - Heathered Maroon - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Heathered Light Blue - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Pants - Heathered Cappuccino",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Pants - Bronzed Brown Big Windowpane",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Pants - Heathered Forest Green",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1210,21 +1172,6 @@
     },
     {
       "name": "Athletic Fit Stretch Blazer - Heathered Cappuccino Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Suit Pants - Heathered Cappuccino",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Suit Pants - Bronzed Brown Big Windowpane",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Pants - Heathered Forest Green",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1689,46 +1636,6 @@
       "hasPO": true
     },
     {
-      "name": "\"The Carlyle\" Blue Bengal Stripe",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Delano\" Brown Mini Lock",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Plaza\" Grey and Green Gingham",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Redford\" White with Black Plus Print",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Beverly\" Blue Mini Dash",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Beaumont\" Grey Abstract Mini Dash",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Claridge\" Lilac Mid Stripe",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Shelbourne\" Slate Blue Mini Gingham",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Tech Ribbed Quarter Zip - Light Olive",
       "recentRestock": false,
       "hasPO": true
@@ -1795,46 +1702,6 @@
     },
     {
       "name": "Silk Tie - Light Blue with Grey & White Stripes",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Stanton\" Light Blue Mini Check",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Tremont\" Navy Circle Geo Print",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Delmar\" Dark Grey Micro Houndstooth",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Linden\" Pale Mint Check",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Callum\" Grey Mini Bengal Stripe",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Waverly\" Light Pink Windowpane",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Kenmore\" Lavender Micro Stripe",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Astor\" Solid Midnight Navy",
       "recentRestock": false,
       "hasPO": true
     },
@@ -2024,7 +1891,87 @@
       "hasPO": true
     },
     {
+      "name": "\"The Carlyle\" Blue Bengal Stripe",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Delano\" Brown Mini Lock",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Plaza\" Grey and Green Gingham",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Redford\" White with Black Plus Print",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Beverly\" Blue Mini Dash",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Beaumont\" Grey Abstract Mini Dash",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Claridge\" Lilac Mid Stripe",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Shelbourne\" Slate Blue Mini Gingham",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "\"The Kellen\" Light Blue Mini Patterned - Classic Fit",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Stanton\" Light Blue Mini Check",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Tremont\" Navy Circle Geo Print",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Delmar\" Dark Grey Micro Houndstooth",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Linden\" Pale Mint Check",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Callum\" Grey Mini Bengal Stripe",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Waverly\" Light Pink Windowpane",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Kenmore\" Lavender Micro Stripe",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Astor\" Solid Midnight Navy",
       "recentRestock": false,
       "hasPO": true
     },
@@ -2089,36 +2036,6 @@
       "hasPO": true
     },
     {
-      "name": "\"The Ellsworth\" Navy, Light Blue and Green Gingham",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Halston\" Light Blue Micro Geo Print",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Bradford\" Light Blue Bengal Stripe",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Lawson\" Tan Mini Windowpane Check",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Carlisle\" Brown Micro Houndstooth",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Parker'' Navy, Light Blue and Pine Green Gingham",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Collared Linen Bomber Jacket - Tan",
       "recentRestock": false,
       "hasPO": true
@@ -2174,6 +2091,11 @@
       "hasPO": true
     },
     {
+      "name": "Seersucker Polo - White",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "\"The Mateo\" Deep Burgundy Abstract Micro",
       "recentRestock": false,
       "hasPO": true
@@ -2189,32 +2111,12 @@
       "hasPO": true
     },
     {
-      "name": "Seersucker Polo - Dark Brown",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Seersucker Polo - Light Grey",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "\"The Harvey\" Solid Navy",
       "recentRestock": false,
       "hasPO": true
     },
     {
       "name": "\"The Gino \"- Solid Dark Olive Green",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Quarter Zip - Solid Black",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Quarter Zip - Solid Navy",
       "recentRestock": false,
       "hasPO": true
     },
@@ -2394,7 +2296,42 @@
       "hasPO": true
     },
     {
-      "name": "Seersucker Polo - White",
+      "name": "\"The Ellsworth\" Navy, Light Blue and Green Gingham",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Halston\" Light Blue Micro Geo Print",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Bradford\" Light Blue Bengal Stripe",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Lawson\" Tan Mini Windowpane Check",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Carlisle\" Brown Micro Houndstooth",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Parker'' Navy, Light Blue and Pine Green Gingham",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Quarter Zip - Solid Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Quarter Zip - Solid Navy",
       "recentRestock": false,
       "hasPO": true
     },
@@ -2415,6 +2352,11 @@
     },
     {
       "name": "\"The Westin\" Navy Diamond Geo",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "#N/A",
       "recentRestock": false,
       "hasPO": true
     },
