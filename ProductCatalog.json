@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-20T11:47:54.736Z",
-  "count": 1664,
+  "lastUpdated": "2026-12-21T11:48:56.321Z",
+  "count": 1665,
   "products": [
     {
       "parentName": "\"The Aaria\" Sport Shirt - Light Grey Bengal Stripe",
@@ -5788,6 +5788,12 @@
     },
     {
       "parentName": "Lightweight Knit Buttonless Polo - Burgundy",
+      "category": "Polos",
+      "poRef": "",
+      "sizes": "3XL, Large, Medium, Small, XL, XXL"
+    },
+    {
+      "parentName": "Lightweight Knit Buttonless Polo - Grey",
       "category": "Polos",
       "poRef": "",
       "sizes": "3XL, Large, Medium, Small, XL, XXL"
