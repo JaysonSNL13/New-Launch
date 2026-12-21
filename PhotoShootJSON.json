@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-21T13:04:51.038Z",
+  "lastUpdated": "2026-12-21T13:05:18.584Z",
   "generatedBy": "photo-shoot-tracker-refresh (scheduled) 2026-12-21 incremental",
   "counts": {
     "total": 447,
     "open": 329,
     "ready": 132,
     "waiting": 197,
-    "blockers": 19
+    "blockers": 11
   },
   "coverage": {
     "runAt": "2026-12-21T13:04:51.038Z",
