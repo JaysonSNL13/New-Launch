@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-20T11:47:51.332Z",
+  "lastUpdated": "2026-12-21T11:48:51.419Z",
   "generatedBy": "buildPhotoBaseJSON (Apps Script) — pre-enrichment base",
   "counts": {
-    "total": 206
+    "total": 207
   },
   "items": [
     {
@@ -5465,6 +5465,34 @@
       ],
       "bulkExf": "2027-04-30",
       "bulkEtaDate": "2027-05-20",
+      "bulkEta": "Late Spring / Early Summer",
+      "shipment": "",
+      "received": false,
+      "landedDate": "",
+      "ppsSize": "",
+      "ppsLanded": false,
+      "ppsDisplay": "",
+      "ppsDate": "",
+      "topsSize": "",
+      "topsLanded": false,
+      "topsDisplay": "",
+      "topsDate": "",
+      "shotStatus": "Not Shot"
+    },
+    {
+      "parentName": "Lightweight Knit Buttonless Polo - Grey",
+      "category": "Polos",
+      "poRef": "ED2562",
+      "skus": [
+        "SL-P-LWKNITGREY-3XL",
+        "SL-P-LWKNITGREY-L",
+        "SL-P-LWKNITGREY-M",
+        "SL-P-LWKNITGREY-S",
+        "SL-P-LWKNITGREY-XL",
+        "SL-P-LWKNITGREY-XXL"
+      ],
+      "bulkExf": "2027-05-01",
+      "bulkEtaDate": "2027-05-21",
       "bulkEta": "Late Spring / Early Summer",
       "shipment": "",
       "received": false,
