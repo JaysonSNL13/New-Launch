@@ -1,7 +1,13 @@
 {
-  "lastUpdated": "2026-12-21T11:49:18.540Z",
-  "count": 451,
+  "lastUpdated": "2026-12-22T11:48:19.756Z",
+  "count": 452,
   "products": [
+    {
+      "name": "Mid-Weight Ribbed Knit Crewneck Sweater - Cream",
+      "recentRestock": true,
+      "hasPO": false,
+      "restock": "2026-12-18"
+    },
     {
       "name": "Athletic fit Stretch Jeans - Navy",
       "recentRestock": true,
@@ -800,16 +806,6 @@
       "hasPO": true
     },
     {
-      "name": "Athletic fit Stretch Jeans - Black",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Jeans - Mid-Blue",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Athletic Fit Stretch Tech Pant - Charcoal",
       "recentRestock": false,
       "hasPO": true
@@ -975,22 +971,17 @@
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Blazer - Heathered Light Blue - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Athletic Fit Stretch Suit Pants - Heathered Cappuccino",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Suit Pants - Bronzed Brown Big Windowpane",
+      "name": "Athletic Fit Stretch Pants - Heathered Forest Green",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Pants - Heathered Forest Green",
+      "name": "Athletic Fit Stretch Blazer - Heathered Light Blue - Short",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1145,11 +1136,6 @@
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Blazer - Bronzed Brown Big Windowpane - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Athletic Fit Stretch Blazer - Heathered Cappuccino Short",
       "recentRestock": false,
       "hasPO": true
@@ -1161,11 +1147,6 @@
     },
     {
       "name": "Athletic Fit Stretch Blazer - Heathered Cappuccino",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Bronzed Brown Big Windowpane",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1351,6 +1332,11 @@
     },
     {
       "name": "Suspenders",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Pants - Bronzed Brown Big Windowpane",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1585,16 +1571,6 @@
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Shorts - Dark Brown",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Shorts - Dark Olive",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "\"The Keaton\" Dark Olive Pique Casual Button Down",
       "recentRestock": false,
       "hasPO": true
@@ -1690,6 +1666,36 @@
       "hasPO": true
     },
     {
+      "name": "Athletic Fit Stretch Blazer - Bronzed Brown Big Windowpane - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Bronzed Brown Big Windowpane",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Shorts - Dark Brown",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Shorts - Dark Olive",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Shorts - White",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic fit Stretch Jeans - Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "Athletic fit Stretch Jeans - Light Blue",
       "recentRestock": false,
       "hasPO": true
@@ -1751,11 +1757,6 @@
     },
     {
       "name": "Knit Tipped Polo - Charcoal with Light Grey",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Shorts - White",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1826,6 +1827,11 @@
     },
     {
       "name": "Athletic fit Stretch Suit Vest - Heathered Maroon",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Jeans - Mid-Blue",
       "recentRestock": false,
       "hasPO": true
     },
