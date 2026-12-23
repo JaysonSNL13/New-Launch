@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-22T11:48:19.756Z",
-  "count": 452,
+  "lastUpdated": "2026-12-23T11:49:44.819Z",
+  "count": 454,
   "products": [
     {
       "name": "Mid-Weight Ribbed Knit Crewneck Sweater - Cream",
@@ -72,31 +72,31 @@
       "name": "Athletic Fit Stretch Suit Pants - Black",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-23"
+      "restock": "2026-12-07"
     },
     {
       "name": "Athletic Fit Stretch Suit Pants - Heathered Navy",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-23"
+      "restock": "2026-12-07"
     },
     {
       "name": "Athletic Fit Stretch Suit Pants - Navy",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-23"
+      "restock": "2026-12-07"
     },
     {
       "name": "Athletic Fit Suit Pants - Lightweight Heathered Light Grey",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-23"
+      "restock": "2026-12-16"
     },
     {
       "name": "Athletic Fit Stretch Suit Pants - Lightweight Heathered Bamboo",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-23"
+      "restock": "2026-12-16"
     },
     {
       "name": "Athletic Fit Stretch Blazer - Black",
@@ -498,31 +498,31 @@
       "name": "Athletic Fit Stretch Suit Pants - Heathered Blue",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-23"
+      "restock": "2026-12-07"
     },
     {
       "name": "Athletic Fit Stretch Suit Pants - Blue Plaid",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-23"
+      "restock": "2026-12-11"
     },
     {
       "name": "Athletic Fit Stretch Suit Pants - Heathered Grey",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-23"
+      "restock": "2026-12-07"
     },
     {
       "name": "Athletic Fit Stretch Suit Pants - Heathered Light Blue",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-23"
+      "restock": "2026-12-07"
     },
     {
       "name": "Athletic Fit Stretch Suit Pants - Heathered Maroon",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-23"
+      "restock": "2026-12-11"
     },
     {
       "name": "Athletic Fit Stretch Tech Pant - Black",
@@ -714,7 +714,7 @@
       "name": "Athletic Fit Stretch Flat Front Waistband Tuxedo Pants - Black",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-23"
+      "restock": "2026-12-04"
     },
     {
       "name": "Athletic Fit Stretch Blazer - Heathered Blue",
@@ -771,37 +771,22 @@
       "restock": "2026-11-27"
     },
     {
-      "name": "Dress Socks - Navy",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-23"
-    },
-    {
-      "name": "Dress Socks - Charcoal",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-23"
+      "name": "Trimmer",
+      "recentRestock": false,
+      "hasPO": true
     },
     {
       "name": "Dress Socks - Black",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-23"
+      "recentRestock": false,
+      "hasPO": true
     },
     {
-      "name": "Branded No-Show Socks - White",
-      "recentRestock": true,
-      "hasPO": false,
-      "restock": "2026-11-23"
+      "name": "Dress Socks - Charcoal",
+      "recentRestock": false,
+      "hasPO": true
     },
     {
-      "name": "Branded No-Show Socks - Black",
-      "recentRestock": true,
-      "hasPO": false,
-      "restock": "2026-11-23"
-    },
-    {
-      "name": "Trimmer",
+      "name": "Dress Socks - Navy",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1581,16 +1566,6 @@
       "hasPO": true
     },
     {
-      "name": "Collared Sweater Bomber - Black and Charcoal",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Collared Sweater Bomber - Tan and Cream",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Tech Ribbed Quarter Zip - Light Olive",
       "recentRestock": false,
       "hasPO": true
@@ -1672,6 +1647,16 @@
     },
     {
       "name": "Athletic Fit Stretch Blazer - Bronzed Brown Big Windowpane",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Collared Sweater Bomber - Black and Charcoal",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Collared Sweater Bomber - Tan and Cream",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1822,6 +1807,16 @@
     },
     {
       "name": "Mid-Weight Ribbed Quarter Zip - Grey",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Lightweight Performance Bomber - Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Lightweight Performance Bomber - Olive",
       "recentRestock": false,
       "hasPO": true
     },
@@ -2342,6 +2337,16 @@
     },
     {
       "name": "Lightweight Knit Buttonless Polo - Grey",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Brushed Mid-Weight Long Sleeve V-Neck - White",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Brushed Mid-Weight Long Sleeve V-Neck - Black",
       "recentRestock": false,
       "hasPO": true
     },
