@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-22T11:48:12.570Z",
-  "count": 1665,
+  "lastUpdated": "2026-12-23T11:47:39.058Z",
+  "count": 1669,
   "products": [
     {
       "parentName": "\"The Aaria\" Sport Shirt - Light Grey Bengal Stripe",
@@ -4923,6 +4923,18 @@
       "sizes": "Small, Medium, Large, XL, XXL, 3XL"
     },
     {
+      "parentName": "Brushed Mid-Weight Long Sleeve V-Neck - Black",
+      "category": "VNECK",
+      "poRef": "",
+      "sizes": "Small, Medium, Large, XL, XXL, 3XL"
+    },
+    {
+      "parentName": "Brushed Mid-Weight Long Sleeve V-Neck - White",
+      "category": "VNECK",
+      "poRef": "",
+      "sizes": "Small, Medium, Large, XL, XXL, 3XL"
+    },
+    {
       "parentName": "Brushed Mid-Weight Short Sleeve Crewneck - Black",
       "category": "SS Crewnecks",
       "poRef": "",
@@ -5833,6 +5845,18 @@
       "category": "Jogger",
       "poRef": "",
       "sizes": "3XL, Large, Medium, Small, XL, XS, XXL"
+    },
+    {
+      "parentName": "Lightweight Performance Bomber - Black",
+      "category": "Jackets",
+      "poRef": "",
+      "sizes": "Small, Medium, Large, XL, XXL, 3XL"
+    },
+    {
+      "parentName": "Lightweight Performance Bomber - Olive",
+      "category": "Jackets",
+      "poRef": "",
+      "sizes": "Small, Medium, Large, XL, XXL, 3XL"
     },
     {
       "parentName": "Lightweight Ribbed Knit Crewneck Sweater - Dark Grey & Beige",
