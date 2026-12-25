@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T11:47:54.966Z",
+  "lastUpdated": "2026-12-25T11:48:21.835Z",
   "count": 453,
   "products": [
     {
@@ -138,7 +138,7 @@
       "name": "Athletic Fit Stretch Blazer - Navy",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-25"
+      "restock": "2026-12-16"
     },
     {
       "name": "Tuxedo Studs (Set of 5)",
@@ -1028,21 +1028,6 @@
       "hasPO": true
     },
     {
-      "name": "Brushed Mid-Weight Long Sleeve Crewneck - White",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Brushed Mid-Weight Long Sleeve Crewneck - Black",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Brushed Mid-Weight Long Sleeve Crewneck - Olive",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Brushed Mid-Weight Short Sleeve Crewneck - Black",
       "recentRestock": false,
       "hasPO": true
@@ -1074,6 +1059,21 @@
     },
     {
       "name": "Performance Cotton Twill 5 Pocket Pant - Light Grey",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Brushed Mid-Weight Long Sleeve Crewneck - Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Brushed Mid-Weight Long Sleeve Crewneck - Olive",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Brushed Mid-Weight Long Sleeve Crewneck - White",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1638,6 +1638,46 @@
       "hasPO": true
     },
     {
+      "name": "\"The Stanton\" Light Blue Mini Check",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Tremont\" Navy Circle Geo Print",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Delmar\" Dark Grey Micro Houndstooth",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Linden\" Pale Mint Check",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Callum\" Grey Mini Bengal Stripe",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Waverly\" Light Pink Windowpane",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Kenmore\" Lavender Micro Stripe",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Astor\" Solid Midnight Navy",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "Suspenders",
       "recentRestock": false,
       "hasPO": true
@@ -1793,16 +1833,6 @@
       "hasPO": true
     },
     {
-      "name": "\"The Loveland\" Olive and Black Bengal Mini Stripe",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Hardy\" Brown with Light Brown Geo Squares",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Mid-Weight Ribbed Quarter Zip - Black",
       "recentRestock": false,
       "hasPO": true
@@ -1819,6 +1849,16 @@
     },
     {
       "name": "Lightweight Performance Bomber - Olive",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Loveland\" Olive and Black Bengal Mini Stripe",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Hardy\" Brown with Light Brown Geo Squares",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1913,46 +1953,6 @@
       "hasPO": true
     },
     {
-      "name": "\"The Stanton\" Light Blue Mini Check",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Tremont\" Navy Circle Geo Print",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Delmar\" Dark Grey Micro Houndstooth",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Linden\" Pale Mint Check",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Callum\" Grey Mini Bengal Stripe",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Waverly\" Light Pink Windowpane",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Kenmore\" Lavender Micro Stripe",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Astor\" Solid Midnight Navy",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Athletic Fit Stretch Blazer - Tan Herringbone",
       "recentRestock": false,
       "hasPO": true
@@ -2009,6 +2009,36 @@
     },
     {
       "name": "Performance Cotton Twill Shorts - Tan",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Ellsworth\" Navy, Light Blue and Green Gingham",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Halston\" Light Blue Micro Geo Print",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Bradford\" Light Blue Bengal Stripe",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Lawson\" Tan Mini Windowpane Check",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Carlisle\" Brown Micro Houndstooth",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Parker'' Navy, Light Blue and Pine Green Gingham",
       "recentRestock": false,
       "hasPO": true
     },
@@ -2269,36 +2299,6 @@
     },
     {
       "name": "\"The Langley\" Navy Micro Rectangle Polo",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Ellsworth\" Navy, Light Blue and Green Gingham",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Halston\" Light Blue Micro Geo Print",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Bradford\" Light Blue Bengal Stripe",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Lawson\" Tan Mini Windowpane Check",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Carlisle\" Brown Micro Houndstooth",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Parker'' Navy, Light Blue and Pine Green Gingham",
       "recentRestock": false,
       "hasPO": true
     },
