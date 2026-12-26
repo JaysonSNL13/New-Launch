@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T11:48:08.320Z",
+  "lastUpdated": "2026-12-26T11:47:01.346Z",
   "generatedBy": "buildPhotoBaseJSON (Apps Script) — pre-enrichment base",
   "counts": {
     "total": 207
@@ -934,7 +934,7 @@
         "SL-BLAZER-GREYCHECK-48"
       ],
       "bulkExf": "2026-10-22",
-      "bulkEtaDate": "2027-01-01",
+      "bulkEtaDate": "2027-01-02",
       "bulkEta": "Early January",
       "shipment": "Sea",
       "received": false,
@@ -963,7 +963,7 @@
         "SL-BLAZER-MCHARCOAL-48"
       ],
       "bulkExf": "2026-10-22",
-      "bulkEtaDate": "2027-01-01",
+      "bulkEtaDate": "2027-01-02",
       "bulkEta": "Early January",
       "shipment": "Sea",
       "received": false,
@@ -992,7 +992,7 @@
         "SL-BLAZER-SPRUCEGREEN-48"
       ],
       "bulkExf": "2026-10-22",
-      "bulkEtaDate": "2027-01-01",
+      "bulkEtaDate": "2027-01-02",
       "bulkEta": "Early January",
       "shipment": "Sea",
       "received": false,
@@ -1021,7 +1021,7 @@
         "SL-BLAZER-STONEBLUE-48"
       ],
       "bulkExf": "2026-10-22",
-      "bulkEtaDate": "2027-01-01",
+      "bulkEtaDate": "2027-01-02",
       "bulkEta": "Early January",
       "shipment": "Sea",
       "received": false,
@@ -1052,7 +1052,7 @@
         "SL-PANT-GREYCHECK-40"
       ],
       "bulkExf": "2026-10-22",
-      "bulkEtaDate": "2027-01-01",
+      "bulkEtaDate": "2027-01-02",
       "bulkEta": "Early January",
       "shipment": "Sea",
       "received": false,
@@ -1083,7 +1083,7 @@
         "SL-PANT-MCHARCOAL-40"
       ],
       "bulkExf": "2026-10-22",
-      "bulkEtaDate": "2027-01-01",
+      "bulkEtaDate": "2027-01-02",
       "bulkEta": "Early January",
       "shipment": "Sea",
       "received": false,
@@ -1114,7 +1114,7 @@
         "SL-PANT-SPRUCEGREEN-40"
       ],
       "bulkExf": "2026-10-22",
-      "bulkEtaDate": "2027-01-01",
+      "bulkEtaDate": "2027-01-02",
       "bulkEta": "Early January",
       "shipment": "Sea",
       "received": false,
@@ -1145,7 +1145,7 @@
         "SL-PANT-STONEBLUE-40"
       ],
       "bulkExf": "2026-10-22",
-      "bulkEtaDate": "2027-01-01",
+      "bulkEtaDate": "2027-01-02",
       "bulkEta": "Early January",
       "shipment": "Sea",
       "received": false,
@@ -1172,7 +1172,7 @@
         "SL-BLAZER-GREYCHECK-46SHORT"
       ],
       "bulkExf": "2026-10-22",
-      "bulkEtaDate": "2027-01-01",
+      "bulkEtaDate": "2027-01-02",
       "bulkEta": "Early January",
       "shipment": "Sea",
       "received": false,
@@ -1199,7 +1199,7 @@
         "SL-BLAZER-MCHARCOAL-46SHORT"
       ],
       "bulkExf": "2026-10-22",
-      "bulkEtaDate": "2027-01-01",
+      "bulkEtaDate": "2027-01-02",
       "bulkEta": "Early January",
       "shipment": "Sea",
       "received": false,
@@ -1226,7 +1226,7 @@
         "SL-BLAZER-SPRUCEGREEN-46SHORT"
       ],
       "bulkExf": "2026-10-22",
-      "bulkEtaDate": "2027-01-01",
+      "bulkEtaDate": "2027-01-02",
       "bulkEta": "Early January",
       "shipment": "Sea",
       "received": false,
@@ -1253,7 +1253,7 @@
         "SL-BLAZER-STONEBLUE-46SHORT"
       ],
       "bulkExf": "2026-10-22",
-      "bulkEtaDate": "2027-01-01",
+      "bulkEtaDate": "2027-01-02",
       "bulkEta": "Early January",
       "shipment": "Sea",
       "received": false,
