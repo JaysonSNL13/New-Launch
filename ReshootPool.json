@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T11:47:18.102Z",
+  "lastUpdated": "2026-12-27T11:47:52.421Z",
   "count": 453,
   "products": [
     {
@@ -576,7 +576,7 @@
       "name": "\"The Baxter\" Blue Mini Line Patterned Windowpane",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-27"
+      "restock": "2026-12-08"
     },
     {
       "name": "\"The Springer\" Limited Edition: White with Navy Accents",
@@ -588,13 +588,13 @@
       "name": "\"The Springer\" Solid White",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-27"
+      "restock": "2026-12-08"
     },
     {
       "name": "\"The Von\" Solid Black",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-27"
+      "restock": "2026-12-10"
     },
     {
       "name": "\"The Briggs'' Solid White with Light Blue Accents - Classic Fit",
@@ -642,7 +642,7 @@
       "name": "\"The Brady\" Light Pink & Light Blue Mini check",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-27"
+      "restock": "2026-12-08"
     },
     {
       "name": "\"The Briggs\" Solid White with Light Blue Accents",
@@ -666,19 +666,19 @@
       "name": "\"The Javier\" Pale Blue",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-27"
+      "restock": "2026-12-08"
     },
     {
       "name": "\"The Leonardo\" Solid White With Tortoise Shell Buttons",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-27"
+      "restock": "2026-12-08"
     },
     {
       "name": "\"The Vance\" Springer Limited Edition with Shadow Grey Accents",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-27"
+      "restock": "2026-12-08"
     },
     {
       "name": "\"The Howard\" Solid Navy",
@@ -690,19 +690,19 @@
       "name": "\"The Melrose\" Light Purple Weave",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-27"
+      "restock": "2026-12-08"
     },
     {
       "name": "\"The Peter\" Light Blue Weave",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-27"
+      "restock": "2026-12-08"
     },
     {
       "name": "The Solid White Tuxedo Shirt",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-27"
+      "restock": "2026-12-08"
     },
     {
       "name": "\"The Winchester\" Pink Weave",
@@ -768,7 +768,7 @@
       "name": "Athletic fit Stretch Suit Vest - Blue Plaid",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-27"
+      "restock": "2026-12-01"
     },
     {
       "name": "Athletic Fit Stretch Blazer - Blue Plaid - Short",
@@ -778,9 +778,8 @@
     },
     {
       "name": "\"The Morrison\" Blue & White Mini Pattern",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-27"
+      "recentRestock": false,
+      "hasPO": true
     },
     {
       "name": "Athletic Fit Stretch Jeans - Slate Grey",
