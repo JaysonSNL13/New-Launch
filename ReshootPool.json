@@ -1,7 +1,31 @@
 {
-  "lastUpdated": "2026-12-27T11:47:52.421Z",
+  "lastUpdated": "2026-12-28T11:47:36.700Z",
   "count": 453,
   "products": [
+    {
+      "name": "Athletic Fit Stretch Tech Pant - Charcoal",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-23"
+    },
+    {
+      "name": "Athletic Fit Stretch Tech Pant - Light Grey",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-10"
+    },
+    {
+      "name": "Athletic Fit Stretch Tech Pant - Navy",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-10"
+    },
+    {
+      "name": "Athletic Fit Stretch Tech Pant - Olive",
+      "recentRestock": true,
+      "hasPO": true,
+      "restock": "2026-12-23"
+    },
     {
       "name": "Athletic fit Stretch Jeans - Black",
       "recentRestock": true,
@@ -555,19 +579,7 @@
       "restock": "2026-12-10"
     },
     {
-      "name": "Athletic Fit Stretch Tech Pant - Light Grey",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-12-10"
-    },
-    {
       "name": "Athletic Fit Stretch Tech Pant - Mid Khaki",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-12-10"
-    },
-    {
-      "name": "Athletic Fit Stretch Tech Pant - Navy",
       "recentRestock": true,
       "hasPO": true,
       "restock": "2026-12-10"
@@ -1128,16 +1140,6 @@
     },
     {
       "name": "Athletic Fit Stretch Blazer - Heathered Cappuccino",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Tech Pant - Charcoal",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Tech Pant - Olive",
       "recentRestock": false,
       "hasPO": true
     },
