@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T13:12:57.930Z",
+  "lastUpdated": "2026-12-29T13:14:00.563Z",
   "generatedBy": "photo-shoot-tracker-refresh (scheduled) 2026-12-29 incremental",
   "counts": {
     "total": 451,
@@ -9,8 +9,8 @@
     "blockers": 11
   },
   "coverage": {
-    "runAt": "2026-12-29T13:12:57.930Z",
-    "checkedAt": "2026-12-29T13:12:57.930Z",
+    "runAt": "2026-12-29T13:14:00.563Z",
+    "checkedAt": "2026-12-29T13:14:00.563Z",
     "lastPublishedBefore": "2026-12-28T14:29:06.934Z",
     "baseStyles": 207,
     "feedStyles": 451,
@@ -31,7 +31,7 @@
     "talMapEntries": 220,
     "talMapHolds": 3,
     "talMapUnmatchedNote": "3 holds are on legacy SUIT| keys (Grey Plaid, Heathered Olive, Navy & Black Microcheck) not in feed - untouched",
-    "notInTracker": 9,
+    "notInTracker": 10,
     "posParsed": 36,
     "posWithNewActivity": 36,
     "posCheckedIncremental": 73,
@@ -51,6 +51,7 @@
       "TH3651 | The Parker dress shirt - on the PO, not in base",
       "ED2535 | Seersucker Shorts - confirm Black (500 units) | WATCHLIST",
       "TH3643 | Blazers (incl. Bamboo, Heathered Maroon) | WATCHLIST",
+      "SC5020 | Suit Pants (incl. Blue Plaid) - launch vs reorder not confirmed | AT RISK",
       "TH3644 | Suit Vest | WATCHLIST",
       "TAL6110 | Suit Pants | WATCHLIST",
       "TH3595 | Sport Shirt | not in today's capped list",
@@ -58,7 +59,7 @@
     ],
     "renamed": [],
     "posCarriedForward": 37,
-    "notInTrackerNewLaunchCandidates": "ED2526 strongest. Dropped from the list: ED2564 (email says REORDER); SC5021, SC5022, SC5023, TAL6106, TAL6111 (core colours, look like reorders); SC5020, SC5024 (SC5024 is a repeat order); TH3672 (thread is staple dress pants). SC5025, SC5026 not in today's capped list, not re-checked."
+    "notInTrackerNewLaunchCandidates": "ED2526 strongest. Dropped from the list: ED2564 (email says REORDER); SC5021, SC5022, SC5023, TAL6106, TAL6111 (core colours, look like reorders); SC5024 (repeat order); TH3672 (thread is staple dress pants). SC5025, SC5026 not in today's capped list, not re-checked."
   },
   "items": [
     {
