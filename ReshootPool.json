@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T11:47:36.700Z",
+  "lastUpdated": "2026-12-30T11:48:41.663Z",
   "count": 453,
   "products": [
     {
@@ -258,13 +258,13 @@
       "name": "Pocket Square - Maroon",
       "recentRestock": true,
       "hasPO": false,
-      "restock": "2026-11-30"
+      "restock": "2026-12-16"
     },
     {
       "name": "Pocket Square - Navy",
       "recentRestock": true,
       "hasPO": false,
-      "restock": "2026-11-30"
+      "restock": "2026-12-16"
     },
     {
       "name": "Pocket Square - Pink",
@@ -378,13 +378,13 @@
       "name": "Athletic Fit Stretch Tuxedo Jacket - Black with Peak Lapel - SHORT",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-30"
+      "restock": "2026-12-15"
     },
     {
       "name": "Athletic Fit Stretch Tuxedo Jacket - Black with Peak Lapel",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-30"
+      "restock": "2026-12-15"
     },
     {
       "name": "Athletic Fit Stretch Tuxedo Jacket - Navy with Peak Lapel",
@@ -672,7 +672,7 @@
       "name": "\"The Jameson\" Mini Navy Dot Print",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-30"
+      "restock": "2026-12-08"
     },
     {
       "name": "\"The Javier\" Pale Blue",
@@ -726,7 +726,7 @@
       "name": "\"The Smokey\" Solid White With Olive Accents",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-11-30"
+      "restock": "2026-12-08"
     },
     {
       "name": "\"The Rocky'' Powder Blue with White Stripes",
@@ -783,18 +783,12 @@
       "restock": "2026-12-01"
     },
     {
-      "name": "Athletic Fit Stretch Blazer - Blue Plaid - Short",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-11-30"
-    },
-    {
-      "name": "\"The Morrison\" Blue & White Mini Pattern",
+      "name": "Athletic Fit Stretch Jeans - Slate Grey",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Jeans - Slate Grey",
+      "name": "\"The Morrison\" Blue & White Mini Pattern",
       "recentRestock": false,
       "hasPO": true
     },
@@ -904,11 +898,6 @@
       "hasPO": true
     },
     {
-      "name": "Casual Stretch Belt - Brown",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "\"The Kelce\" Solid Dark Olive Green",
       "recentRestock": false,
       "hasPO": true
@@ -940,16 +929,6 @@
     },
     {
       "name": "Athletic Fit Stretch Blazer - Heathered Maroon - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Suit Pants - Heathered Cappuccino",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Pants - Heathered Forest Green",
       "recentRestock": false,
       "hasPO": true
     },
@@ -995,6 +974,11 @@
     },
     {
       "name": "\"The Kellen\" Light Blue Mini Patterned",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Blue Plaid - Short",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1134,6 +1118,16 @@
       "hasPO": true
     },
     {
+      "name": "Athletic Fit Stretch Suit Pants - Heathered Cappuccino",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Pants - Heathered Forest Green",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "Athletic Fit Stretch Blazer - Heathered Forest Green",
       "recentRestock": false,
       "hasPO": true
@@ -1179,41 +1173,6 @@
       "hasPO": true
     },
     {
-      "name": "Casual Stretch Belt - Black",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Casual Stretch Belt - Light Brown",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Casual Stretch Belt - Light Grey",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Maroon Woven Silk Tie",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Navy with White Dots Woven Silk Tie",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Silk Tie - Hunter Green",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Black Silk Bowtie",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "Athletic Fit Stretch Tech Pant - White",
       "recentRestock": false,
       "hasPO": true
@@ -1249,12 +1208,42 @@
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Pants - Black Seersucker",
+      "name": "Casual Stretch Belt - Black",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "Athletic Fit Stretch Pants - Grey & White Seersucker",
+      "name": "Casual Stretch Belt - Brown",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Casual Stretch Belt - Light Brown",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Casual Stretch Belt - Light Grey",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Maroon Woven Silk Tie",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Navy with White Dots Woven Silk Tie",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Silk Tie - Hunter Green",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Black Silk Bowtie",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1290,41 +1279,6 @@
     },
     {
       "name": "Athletic fit Stretch Suit Vest - Heathered Navy",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The McKinney\" Army Green Mosaic",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Edgewood\" Black with Grey Geo Squares",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Dominque\" Mid-Brown Bengal Stripe",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Tuxedo Jacket - Solid Cream with White Shawl Lapel",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Tuxedo Jacket - Double Breasted Solid Black with Peak Lapel",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Tuxedo Jacket - Black with Shawl Lapel",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Suit Pants - Bronzed Brown Big Windowpane",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1684,7 +1638,17 @@
       "hasPO": true
     },
     {
-      "name": "\"The Mercer\" Solid Black",
+      "name": "\"The McKinney\" Army Green Mosaic",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Edgewood\" Black with Grey Geo Squares",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Dominque\" Mid-Brown Bengal Stripe",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1695,6 +1659,26 @@
     },
     {
       "name": "Athletic Fit Stretch Blazer - Bronzed Brown Big Windowpane",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Pants - Bronzed Brown Big Windowpane",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Tuxedo Jacket - Solid Cream with White Shawl Lapel",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Tuxedo Jacket - Double Breasted Solid Black with Peak Lapel",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Tuxedo Jacket - Black with Shawl Lapel",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1844,6 +1828,11 @@
       "hasPO": true
     },
     {
+      "name": "\"The Mercer\" Solid Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "Lightweight Performance Bomber - Black",
       "recentRestock": false,
       "hasPO": true
@@ -1865,6 +1854,16 @@
     },
     {
       "name": "Athletic fit Stretch Suit Vest - Heathered Maroon",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Pants - Black Seersucker",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Pants - Grey & White Seersucker",
       "recentRestock": false,
       "hasPO": true
     },
