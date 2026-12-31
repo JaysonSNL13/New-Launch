@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-30T11:48:41.663Z",
-  "count": 453,
+  "lastUpdated": "2026-12-31T11:48:31.878Z",
+  "count": 452,
   "products": [
     {
       "name": "Athletic Fit Stretch Tech Pant - Charcoal",
@@ -765,29 +765,6 @@
       "restock": "2026-12-02"
     },
     {
-      "name": "Athletic Fit Stretch Suit Vest - Black",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-12-01"
-    },
-    {
-      "name": "Athletic Fit Stretch Suit Vest - Navy",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-12-01"
-    },
-    {
-      "name": "Athletic fit Stretch Suit Vest - Blue Plaid",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-12-01"
-    },
-    {
-      "name": "Athletic Fit Stretch Jeans - Slate Grey",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "\"The Morrison\" Blue & White Mini Pattern",
       "recentRestock": false,
       "hasPO": true
@@ -853,21 +830,6 @@
       "hasPO": true
     },
     {
-      "name": "Dress Socks - Black",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Dress Socks - Charcoal",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Dress Socks - Navy",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "\"The Bronco\" Black Pique Casual Button Down",
       "recentRestock": false,
       "hasPO": true
@@ -898,41 +860,6 @@
       "hasPO": true
     },
     {
-      "name": "\"The Kelce\" Solid Dark Olive Green",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Watertown\" White & Light Blue Mini Windowpane",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Cameron\" Solid Ivory",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Hampton\" White with Navy Accents",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Kirkway\" - Solid Sage Green",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Marco'' Solid White with Tortoise Shell Buttons",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Heathered Maroon - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
       "name": "\"The Westport\" Black Short Sleeve Crewneck",
       "recentRestock": false,
       "hasPO": true
@@ -944,6 +871,11 @@
     },
     {
       "name": "\"The Sinclair\" Heathered Cream Short Sleeve Crewneck",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Heathered Maroon - Short",
       "recentRestock": false,
       "hasPO": true
     },
@@ -998,7 +930,22 @@
       "hasPO": true
     },
     {
+      "name": "Athletic fit Stretch Suit Vest - Blue Plaid",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "Athletic fit Stretch Suit Vest - Lightweight Heathered Bamboo",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Vest - Black",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Suit Vest - Navy",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1143,12 +1090,12 @@
       "hasPO": true
     },
     {
-      "name": "\"The Bellamy\" Business Blue - Classic Fit",
+      "name": "\"The Kelce\" Solid Dark Olive Green",
       "recentRestock": false,
       "hasPO": true
     },
     {
-      "name": "\"The Westfield'' Solid Sage Green - Classic Fit",
+      "name": "\"The Watertown\" White & Light Blue Mini Windowpane",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1169,6 +1116,16 @@
     },
     {
       "name": "\"The Prescott\" Abstract Black and Grey Houndstooth",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Bellamy\" Business Blue - Classic Fit",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Westfield'' Solid Sage Green - Classic Fit",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1194,6 +1151,11 @@
     },
     {
       "name": "\"The Evander\" Cotton Dress Shirt - Blue and White Microcheck",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Cameron\" Solid Ivory",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1828,6 +1790,21 @@
       "hasPO": true
     },
     {
+      "name": "\"The Hampton\" White with Navy Accents",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Kirkway\" - Solid Sage Green",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Marco'' Solid White with Tortoise Shell Buttons",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "\"The Mercer\" Solid Black",
       "recentRestock": false,
       "hasPO": true
@@ -2384,6 +2361,21 @@
     },
     {
       "name": "Athletic Fit Stretch Suit Pants - Sage Green Pinstripe",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Orchid\" Abstract Purple Mini Dot Print",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Harold\" Abstract Floral Print",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Friday\" Charcoal Micro Dot Print",
       "recentRestock": false,
       "hasPO": true
     },
