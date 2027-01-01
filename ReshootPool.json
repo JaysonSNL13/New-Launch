@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T11:48:31.878Z",
+  "lastUpdated": "2027-01-01T11:48:55.570Z",
   "count": 452,
   "products": [
     {
@@ -354,7 +354,7 @@
       "name": "Athletic Fit Stretch Blazer - Heathered Navy - Short",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-12-02"
+      "restock": "2026-12-15"
     },
     {
       "name": "Athletic Fit Stretch Blazer - Lightweight Heathered Light Grey - Short",
@@ -366,7 +366,7 @@
       "name": "Athletic Fit Stretch Blazer - Black - Short",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-12-02"
+      "restock": "2026-12-15"
     },
     {
       "name": "Athletic Fit Stretch Blazer - Navy - Short",
@@ -753,18 +753,6 @@
       "restock": "2026-12-03"
     },
     {
-      "name": "Athletic Fit Stretch Blazer - Heathered Bamboo - Short",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-12-02"
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Heathered Blue - Short",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-12-02"
-    },
-    {
       "name": "\"The Morrison\" Blue & White Mini Pattern",
       "recentRestock": false,
       "hasPO": true
@@ -875,7 +863,17 @@
       "hasPO": true
     },
     {
+      "name": "Athletic Fit Stretch Blazer - Heathered Blue - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "Athletic Fit Stretch Blazer - Heathered Maroon - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Heathered Bamboo - Short",
       "recentRestock": false,
       "hasPO": true
     },
