@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T11:48:55.570Z",
+  "lastUpdated": "2027-01-02T11:48:15.060Z",
   "count": 452,
   "products": [
     {
@@ -144,13 +144,13 @@
       "name": "Athletic Fit Stretch Blazer - Heathered Grey",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-12-03"
+      "restock": "2026-12-16"
     },
     {
       "name": "Athletic Fit Stretch Blazer - Heathered Light Blue",
       "recentRestock": true,
       "hasPO": true,
-      "restock": "2026-12-03"
+      "restock": "2026-12-16"
     },
     {
       "name": "Athletic Fit Stretch Blazer - Heathered Navy",
@@ -741,18 +741,6 @@
       "restock": "2026-12-04"
     },
     {
-      "name": "Athletic Fit Stretch Blazer - Heathered Blue",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-12-03"
-    },
-    {
-      "name": "Athletic Fit Stretch Blazer - Heathered Maroon",
-      "recentRestock": true,
-      "hasPO": true,
-      "restock": "2026-12-03"
-    },
-    {
       "name": "\"The Morrison\" Blue & White Mini Pattern",
       "recentRestock": false,
       "hasPO": true
@@ -843,6 +831,11 @@
       "hasPO": true
     },
     {
+      "name": "Athletic Fit Stretch Blazer - Heathered Blue",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "Athletic Fit Stretch Blazer - Lightweight Heathered Bamboo",
       "recentRestock": false,
       "hasPO": true
@@ -874,6 +867,11 @@
     },
     {
       "name": "Athletic Fit Stretch Blazer - Heathered Bamboo - Short",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "Athletic Fit Stretch Blazer - Heathered Maroon",
       "recentRestock": false,
       "hasPO": true
     },
@@ -1423,6 +1421,46 @@
       "hasPO": true
     },
     {
+      "name": "\"The Carlyle\" Blue Bengal Stripe",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Delano\" Brown Mini Lock",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Plaza\" Grey and Green Gingham",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Redford\" White with Black Plus Print",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Beverly\" Blue Mini Dash",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Beaumont\" Grey Abstract Mini Dash",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Claridge\" Lilac Mid Stripe",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
+      "name": "\"The Shelbourne\" Slate Blue Mini Gingham",
+      "recentRestock": false,
+      "hasPO": true
+    },
+    {
       "name": "\"The Armstrong'' Olive Pique Short Sleeve Button Down",
       "recentRestock": false,
       "hasPO": true
@@ -1879,46 +1917,6 @@
     },
     {
       "name": "Athletic Fit Stretch Linen Blazer - Tan - Short",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Carlyle\" Blue Bengal Stripe",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Delano\" Brown Mini Lock",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Plaza\" Grey and Green Gingham",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Redford\" White with Black Plus Print",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Beverly\" Blue Mini Dash",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Beaumont\" Grey Abstract Mini Dash",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Claridge\" Lilac Mid Stripe",
-      "recentRestock": false,
-      "hasPO": true
-    },
-    {
-      "name": "\"The Shelbourne\" Slate Blue Mini Gingham",
       "recentRestock": false,
       "hasPO": true
     },
